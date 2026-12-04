@@ -1,0 +1,220 @@
+{
+  "levels": [
+    {
+      "number": 1,
+      "name": "Verwarming Basis",
+      "modules": [
+        {
+          "id": "systeem",
+          "number": 1,
+          "name": "Hoe werkt een verwarmingssysteem?",
+          "summary": "Herken de hoofdonderdelen en hun functie.",
+          "learn": [ "Warmteopwekker", "Ketel", "Warmtepomp", "Radiatoren", "Aanvoerleiding", "Retourleiding", "Circulatiepomp", "Expansievat" ],
+          "features": [ "Interactieve installatie-tekening", "Onderdelen aanklikken", "Naam + functie tonen", "Quiz" ]
+        },
+        {
+          "id": "basisbegrippen",
+          "number": 2,
+          "name": "Basisbegrippen",
+          "summary": "De taal van waterzijdig inregelen: qv, ΔT, ΔP, vermogen, Kv en Kvs.",
+          "learn": [ "qv", "ΔT", "ΔP", "Vermogen", "Kv", "Kvs" ],
+          "features": [ "Flashcards", "Woordenschat trainer", "Sleep de definitie naar het juiste begrip" ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "Radiatoren",
+      "modules": [
+        {
+          "id": "radiatoren-herkennen",
+          "number": 3,
+          "name": "Radiatoren herkennen",
+          "summary": "Leer typen 10, 11, 20, 21, 22 en 33 herkennen.",
+          "learn": [ "Type 10", "Type 11", "Type 20", "Type 21", "Type 22", "Type 33" ],
+          "features": [ "Fotoherkenning", "Welke radiator zie je?", "Examensimulator" ]
+        },
+        {
+          "id": "radiatorvermogen",
+          "number": 4,
+          "name": "Radiatorvermogen bepalen",
+          "summary": "Meet hoogte en lengte, bepaal type en vermogen.",
+          "learn": [ "Hoogte meten", "Lengte meten", "Type bepalen" ],
+          "features": [ "Virtuele meetlint simulator", "Radiator configurator", "Vermogenscalculator" ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "Rekenen als een monteur",
+      "modules": [
+        {
+          "id": "volumestroom",
+          "number": 5,
+          "name": "Volumestroom berekenen",
+          "summary": "Bereken qv met qv = (0.86 × P) / ΔT.",
+          "learn": [ "Vermogen P", "Temperatuurverschil ΔT", "Eenheden" ],
+          "features": [ "Invoerscherm", "Stap-voor-stap uitleg", "Oefenopgaven", "Examenvragen" ]
+        },
+        {
+          "id": "kv-waarde",
+          "number": 6,
+          "name": "Kv-waarde berekenen",
+          "summary": "Bereken Kv met Kv = qv / √Δp.",
+          "learn": [ "Volumestroom qv", "Drukverschil Δp", "Kvs selecteren" ],
+          "features": [ "Calculator", "Uitleg per stap", "Automatische feedback" ]
+        },
+        {
+          "id": "correctiefactoren",
+          "number": 7,
+          "name": "Correctiefactoren",
+          "summary": "Kies de juiste radiator voor verschillende woningen.",
+          "learn": [ "Oude woning", "Nieuwe woning", "Lage temperatuur verwarming" ],
+          "features": [ "Correctiefactor calculator", "Praktijkcases", "Welke radiator moet je kiezen?" ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "Waterzijdig Inregelen",
+      "modules": [
+        {
+          "id": "waarom-inregelen",
+          "number": 8,
+          "name": "Waarom inregelen?",
+          "summary": "Herken koude radiatoren, geluid en slechte verdeling.",
+          "learn": [ "Koude radiator", "Geluid", "Energieverlies", "Slechte verdeling" ],
+          "features": [ "Foutanalyse simulator", "Before/After vergelijken" ]
+        },
+        {
+          "id": "statisch-dynamisch",
+          "number": 9,
+          "name": "Statisch vs Dynamisch",
+          "summary": "Vergelijk RA-N, RA-DV, ASV en MSV.",
+          "learn": [ "RA-N", "RA-DV", "ASV", "MSV" ],
+          "features": [ "Visuele vergelijking", "Animatie van waterstromen", "Besparingssimulator" ]
+        },
+        {
+          "id": "dynamisch-inregelen",
+          "number": 10,
+          "name": "Dynamisch Inregelen",
+          "summary": "Begrijp drukverschillen en constante volumestroom.",
+          "learn": [ "Drukverschillen", "Constante volumestroom", "Waarom RA-DV slim is" ],
+          "features": [ "Stromingsanimaties", "Live simulatie", "Virtuele installatie" ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "Componentkennis",
+      "modules": [
+        {
+          "id": "radiatorafsluiters",
+          "number": 11,
+          "name": "Radiatorafsluiters",
+          "summary": "Herken en kies RA-N, RA-DV, ASV-PV en ASV-BD.",
+          "learn": [ "RA-N", "RA-DV", "ASV-PV", "ASV-BD" ],
+          "features": [ "Fotoquiz", "Onderdelen herkennen", "Welke afsluiter gebruik je?" ]
+        },
+        {
+          "id": "thermostatische-regelaars",
+          "number": 12,
+          "name": "Thermostatische Regelaars",
+          "summary": "Kies de juiste voeler of elektronische thermostaat.",
+          "learn": [ "Ingebouwde voeler", "Afstandsvoeler", "Afstandsbediening", "Elektronische thermostaat" ],
+          "features": [ "Keuze-simulator", "Praktijkscenario's" ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "Ketel en Pomptechniek",
+      "modules": [
+        {
+          "id": "pompinstellingen",
+          "number": 13,
+          "name": "Pompinstellingen",
+          "summary": "Vergelijk toerental, proportionele druk en constante druk.",
+          "learn": [ "Constant toerental", "Proportionele druk", "Constante druk" ],
+          "features": [ "Grafieken", "Simulaties", "Fouten zoeken" ]
+        },
+        {
+          "id": "bypass-buffervat",
+          "number": 14,
+          "name": "Bypass en Buffervat",
+          "summary": "Bereken minimum volumestroom en leer AVDO toepassen.",
+          "learn": [ "Minimum volumestroom", "Buffervat berekenen", "AVDO gebruiken" ],
+          "features": [ "Calculator", "Praktijkopdrachten", "Diagnostiek" ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "name": "Praktijk Monteur",
+      "modules": [
+        {
+          "id": "vullen-ontluchten",
+          "number": 15,
+          "name": "Vullen en Ontluchten",
+          "summary": "Los de melding 'borrelende radiatoren' systematisch op.",
+          "learn": [ "Ketel uitschakelen", "Systeem vullen", "Radiatoren ontluchten", "Druk controleren" ],
+          "features": [ "Praktijksimulator" ]
+        },
+        {
+          "id": "klantmelding",
+          "number": 16,
+          "name": "Klantmelding Simulator",
+          "summary": "Diagnosticeer koude, suizende radiatoren en een pendelende ketel.",
+          "learn": [ "Lucht", "Voorinstelling", "Pompinstelling", "Druk en volume" ],
+          "features": [ "100+ servicecases", "Diagnose uitvoeren", "Antwoordrapport maken" ]
+        }
+      ]
+    }
+  ],
+  "gamification": {
+    "badges": [
+      {
+        "name": "Radiator Rookie",
+        "icon": "🥉",
+        "description": "Voltooi Level 2"
+      },
+      {
+        "name": "Waterzijdig Warrior",
+        "icon": "🥈",
+        "description": "Voltooi Level 4"
+      },
+      {
+        "name": "Inregel Expert",
+        "icon": "🥇",
+        "description": "Voltooi Level 6"
+      },
+      {
+        "name": "Hydraulisch Meester",
+        "icon": "🏆",
+        "description": "Voltooi alles"
+      }
+    ],
+    "ranks": [
+      {
+        "level": 1,
+        "name": "Leerling"
+      },
+      {
+        "level": 10,
+        "name": "Assistent Monteur"
+      },
+      {
+        "level": 20,
+        "name": "Monteur"
+      },
+      {
+        "level": 30,
+        "name": "Senior Monteur"
+      },
+      {
+        "level": 50,
+        "name": "Inregel Specialist"
+      }
+    ]
+  }
+}
