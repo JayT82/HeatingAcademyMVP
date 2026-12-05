@@ -1362,6 +1362,584 @@
           "xp": 50
         }
       ]
+    },
+    {
+      "number": 8,
+      "name": "Snelgids Dynamisch Inregelen - Verdieping",
+      "modules": [
+        {
+          "id": "regelgeving-inregelen",
+          "number": 17,
+          "name": "Regelgeving waterzijdig inregelen",
+          "summary": "Wanneer ben je wettelijk verplicht om waterzijdig in te regelen?",
+          "learn": [
+            "Het Bbl en de EPBD-richtlijn",
+            "Eisen aan temperatuurregeling en waterzijdig inregelen",
+            "Bijdrage aan het energielabel (NTA 8800)"
+          ],
+          "features": [
+            "Interactieve case: verplicht of niet?"
+          ],
+          "xp": 60,
+          "content": [
+            {
+              "type": "text",
+              "text": "Het Besluit bouwwerken leefomgeving (Bbl, voorheen Bouwbesluit) geeft invulling aan de Europese EPBD-richtlijn voor energieprestatie van gebouwen. Doel: een emissievrije gebouwvoorraad in 2050."
+            },
+            {
+              "type": "list",
+              "title": "Eisen aan temperatuurregeling voor gebruikers",
+              "items": [
+                "Gebruikers moeten per ruimte of verblijfsgebied automatisch de temperatuur kunnen regelen (ruimtethermostaten, thermostatische radiatorkranen)",
+                "Verplicht bij: vervangen van de warmteopwekker in bestaande bouw, vervangen van één warmteopwekker in een centraal gestookte installatie, en altijd bij nieuwbouw",
+                "Uitzondering: niet verplicht als de meerkosten voor zelfregulerende apparatuur meer dan 20% zijn van de totale installatiekosten"
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Eisen aan waterzijdig inregelen",
+              "items": [
+                "Alle onderdelen moeten technisch juist en energetisch optimaal ingeregeld worden: de stooklijn, het afgiftesysteem en het tapwatersysteem",
+                "Verplicht bij vervangen van de warmteopwekker wanneer het systeem al een flowregeling per radiator heeft",
+                "Verplicht bij vervangen van de warmteopwekker wanneer een flowregeling per radiator toevoegen niet meer dan 20% meerkosten geeft",
+                "Altijd verplicht bij nieuwbouw"
+              ]
+            },
+            {
+              "type": "slider",
+              "title": "Case: zijn de meerkosten van flowregeling per radiator toegestaan als vrijstelling?",
+              "unit": "% meerkosten",
+              "min": 0,
+              "max": 40,
+              "step": 1,
+              "default": 10,
+              "threshold": 20,
+              "belowText": "Onder de 20% meerkosten: het aanbrengen van flowregeling per radiator (of zelfregulerende apparatuur) is dan WEL verplicht - de vrijstelling geldt niet.",
+              "aboveText": "Boven de 20% meerkosten: dit valt onder de uitzondering - de verplichting vervalt dan voor dit onderdeel.",
+              "text": "Schuif het percentage meerkosten van de extra apparatuur ten opzichte van de totale installatiekosten."
+            },
+            {
+              "type": "text",
+              "text": "NTA 8800:2024 beoordeelt de energieprestatie van gebouwen en besteedt veel aandacht aan warmte- en distributieverliezen. Thermostatische radiatorkranen en waterzijdig inregelen verminderen deze verliezen en dragen zo bij aan een beter energielabel. Dynamische inregelmethoden scoren beter, omdat ze ook in deellast goed presteren."
+            }
+          ],
+          "quiz": {
+            "question": "Een cv-ketel wordt vervangen en het toevoegen van flowregeling per radiator kost 15% extra. Is waterzijdig inregelen dan verplicht?",
+            "answers": [
+              {
+                "text": "Ja, want de meerkosten zijn minder dan 20%",
+                "correct": true
+              },
+              {
+                "text": "Nee, vervangen van de ketel valt nooit onder de regelgeving",
+                "correct": false
+              },
+              {
+                "text": "Alleen bij nieuwbouw is dit verplicht",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt: onder de 20% meerkosten geldt de verplichting gewoon.",
+            "feedbackWrong": "Niet juist. Bij meerkosten onder de 20% drempel blijft de verplichting gelden."
+          }
+        },
+        {
+          "id": "energetisch-voordeel",
+          "number": 18,
+          "name": "Energetisch voordeel per inregelmethode",
+          "summary": "Vergelijk de energie- en gasbesparing van de vier inregelmethoden volgens NTA 8800.",
+          "learn": [
+            "NTA 8800 / NEN-EN 14336 beoordeling",
+            "Verschil tussen RA-N, MSV, ASV en RA-DV",
+            "Benodigde componenten per methode"
+          ],
+          "features": [
+            "Interactieve vergelijking van 4 methoden"
+          ],
+          "xp": 60,
+          "content": [
+            {
+              "type": "text",
+              "text": "NTA 8800 beoordeelt vier inregelmethoden volgens NEN-EN 14336. Hoe dynamischer de methode, hoe hoger de besparing - de cijfers zijn gebaseerd op onderzoek van iTG Dresden (2019)."
+            },
+            {
+              "type": "select-slider",
+              "title": "Schuif door de 4 inregelmethoden",
+              "options": [
+                {
+                  "label": "RA-N - Statisch inregelen per radiator",
+                  "detail": "★☆☆☆☆☆ · Benodigd: voorinstelbare radiatorafsluiter type RA-N. Besparing per jaar: energie 9 kWh/m², gas 1,02 m³/m²."
+                },
+                {
+                  "label": "MSV - Statisch per radiator + statisch per groep",
+                  "detail": "★★☆☆☆☆ · Benodigd: RA-N + handbediende inregelafsluiter type MSV-BD per strang/woning. Besparing per jaar: energie 11 kWh/m², gas 1,25 m³/m²."
+                },
+                {
+                  "label": "ASV - Statisch per radiator + dynamisch per groep",
+                  "detail": "★★★☆☆☆ · Benodigd: RA-N + drukverschilregelaar type ASV-PV per strang/woning. Besparing per jaar: energie 14 kWh/m², gas 1,60 m³/m²."
+                },
+                {
+                  "label": "RA-DV - Dynamisch inregelen per radiator",
+                  "detail": "★★★★★★ · Benodigd: dynamische radiatorafsluiter type RA-DV (regeling zit al in de afsluiter). Besparing per jaar: energie 15 kWh/m², gas 1,71 m³/m²."
+                }
+              ],
+              "text": "De verbranding van 1 m³ aardgas levert in dit onderzoek 8,79 kWh energie op."
+            },
+            {
+              "type": "text",
+              "text": "Zie je het patroon? Hoe meer componenten de volumestroom dynamisch (in plaats van vast) begrenzen, hoe hoger de besparing - met RA-DV als meest complete oplossing per radiator."
+            }
+          ],
+          "quiz": {
+            "question": "Welke methode heeft als enige geen extra drukverschilregelaar of inregelafsluiter per strang/woning nodig?",
+            "answers": [
+              {
+                "text": "RA-DV, want de regeling zit al in elke radiatorafsluiter",
+                "correct": true
+              },
+              {
+                "text": "RA-N",
+                "correct": false
+              },
+              {
+                "text": "MSV",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Juist - bij RA-DV is alles al per radiator geregeld.",
+            "feedbackWrong": "Niet juist. RA-N en MSV hebben juist extra componenten per strang/woning nodig."
+          }
+        },
+        {
+          "id": "inregelproces",
+          "number": 19,
+          "name": "Het inregelproces uitgelegd",
+          "summary": "De vier stappen die voorafgaan aan en onderdeel zijn van het waterzijdig inregelen.",
+          "learn": [
+            "Radiatorvermogen bepalen",
+            "Benodigde volumestroom",
+            "Voorinstelling en drukverschil per radiator/groep",
+            "Inregelrapport opstellen"
+          ],
+          "features": [
+            "Stappenplan met toelichting"
+          ],
+          "xp": 50,
+          "content": [
+            {
+              "type": "text",
+              "text": "Voordat je kunt inregelen, moet een aantal zaken bekend of bepaald zijn. Dit proces bestaat uit vier samenhangende stappen."
+            },
+            {
+              "type": "click-reveal",
+              "title": "Klik een stap aan voor de toelichting",
+              "entries": [
+                {
+                  "label": "1. Bepaal het radiatorvermogen",
+                  "detail": "Ook in oudere installaties kan een goede inschatting worden gemaakt van het vermogen van bestaande radiatoren, afhankelijk van de gemiddelde watertemperatuur, de afmetingen en het type radiator."
+                },
+                {
+                  "label": "2. Bereken de benodigde volumestroom (qv)",
+                  "detail": "Het startpunt is de maximale hoeveelheid verwarmd water die door de radiator mag stromen, in l/h. qv wordt berekend uit het radiatorvermogen (P) en het verschil tussen aanvoer- en retourtemperatuur (ΔT): qv = (0,86 × P) / ΔT."
+                },
+                {
+                  "label": "3. Stel de voorinstelling en inregelvoorziening in",
+                  "detail": "Om de benodigde volumestroom beheersbaar te maken, wordt de maximale doorlaat van de radiatorafsluiter begrensd op basis van de vooraf bepaalde voorinstelling."
+                },
+                {
+                  "label": "4. Houd het drukverschil onder controle",
+                  "detail": "Het beschikbare drukverschil verschilt per radiator en varieert met de warmtebehoefte en de afstand tot de pomp. Drukvariaties mogen niet tot onnodig hoge volumestromen leiden - daarom wordt het drukverschil per radiator of groep constant gehouden met een drukverschilregelaar."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Met de gratis Danfoss Installer App kun je op basis van vermogen of type en afmetingen van de radiator de inregelstand laten berekenen, en de resultaten vastleggen in een inregelrapport als bewijs dat alles zorgvuldig is bepaald."
+            }
+          ],
+          "quiz": {
+            "question": "Waarom mag het drukverschil over een radiator niet ongecontroleerd variëren?",
+            "answers": [
+              {
+                "text": "Omdat dit tot onnodig hoge volumestromen leidt, ten koste van de energieprestatie",
+                "correct": true
+              },
+              {
+                "text": "Omdat de radiator er dan kouder van wordt",
+                "correct": false
+              },
+              {
+                "text": "Drukverschil heeft geen invloed op de volumestroom",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt - vandaar de drukverschilregelaar per radiator of groep.",
+            "feedbackWrong": "Niet juist. Een te hoog drukverschil geeft juist een te hoge volumestroom."
+          }
+        },
+        {
+          "id": "methode-asv",
+          "number": 20,
+          "name": "Dynamische methode ASV",
+          "summary": "Een drukverschilregelaar per strang of woning houdt de druk automatisch constant.",
+          "learn": [
+            "Werking van de ASV-PV drukverschilregelaar",
+            "Rol van de RA-N per radiator",
+            "Aansluiting van de capillaire meetleiding"
+          ],
+          "features": [
+            "Interactief schema van de componenten"
+          ],
+          "xp": 55,
+          "content": [
+            {
+              "type": "text",
+              "text": "Methode ASV zorgt automatisch voor een constante druk in de stijgleidingen, ongeacht het gedrag van gebruikers of wisselende omstandigheden. Per radiator wordt de volumestroom begrensd via de voorinstelbare RA-N afsluiter."
+            },
+            {
+              "type": "click-reveal",
+              "title": "Klik een onderdeel aan",
+              "entries": [
+                {
+                  "label": "1. RA-N - voorinstelbare radiatorafsluiter",
+                  "detail": "Iedere radiator wordt voorzien van deze voorinstelbare radiatorafsluiter. Voordat het thermostatisch regelelement wordt gemonteerd, wordt eerst de vooraf bepaalde voorinstelling ingesteld."
+                },
+                {
+                  "label": "2. Thermostatisch regelelement",
+                  "detail": "Wordt na het instellen van de voorinstelling op de RA-N gemonteerd en zorgt voor de temperatuurregeling door de bewoner."
+                },
+                {
+                  "label": "3. ASV-PV - drukverschilregelaar",
+                  "detail": "Geplaatst in de retourleiding, per woning of strang. Houdt het drukverschil over de groep radiatoren constant."
+                },
+                {
+                  "label": "4. ASV-BD - inregelafsluiter (optioneel)",
+                  "detail": "De capillaire meetleiding van de ASV-PV wordt aangesloten op de aanvoerleiding, vaak via deze inregelafsluiter, zodat een controlemeting mogelijk is."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Resultaat: ongeacht wijzigingen in het gedrag van bewoners of het weer blijft de druk over de groep radiatoren constant, zodat de vooraf ingestelde volumestromen gehandhaafd blijven."
+            }
+          ],
+          "quiz": {
+            "question": "Waar wordt de ASV-PV drukverschilregelaar bij methode ASV geplaatst?",
+            "answers": [
+              {
+                "text": "Per woning of strang in de retourleiding",
+                "correct": true
+              },
+              {
+                "text": "In elke radiator afzonderlijk",
+                "correct": false
+              },
+              {
+                "text": "Alleen in de ketel",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Juist, en de meetleiding wordt op de aanvoerleiding aangesloten.",
+            "feedbackWrong": "Niet juist. De ASV-PV zit per strang/woning, niet per radiator."
+          }
+        },
+        {
+          "id": "methode-dv",
+          "number": 21,
+          "name": "Dynamische methode DV",
+          "summary": "Eén radiatorafsluiter met geïntegreerde drukverschilregeling - geen extra componenten nodig.",
+          "learn": [
+            "Werking van de RA-DV afsluiter",
+            "Maximaal drukverschil van 60 kPa",
+            "Maximaal radiatorvermogen (3000-4500 W)"
+          ],
+          "features": [
+            "Interactief schuifje: drukverschil tot 60 kPa"
+          ],
+          "xp": 55,
+          "content": [
+            {
+              "type": "text",
+              "text": "De RA-DV is een radiatorafsluiter met geïntegreerde drukverschilregeling, rechtstreeks op de radiator gemonteerd. Dit maakt extra componenten in de stijgleidingen overbodig - het systeem is automatisch hydraulisch in balans, ongeacht wijzigingen in de omstandigheden."
+            },
+            {
+              "type": "click-reveal",
+              "title": "Klik een onderdeel aan",
+              "entries": [
+                {
+                  "label": "1. Voorinstelling",
+                  "detail": "Bepaalt de maximale volumestroom door de radiator, net als bij RA-N."
+                },
+                {
+                  "label": "2. Geïntegreerde drukverschilregeling (Δp)",
+                  "detail": "Maakt een aparte inregelvoorziening per strang of woning overbodig."
+                },
+                {
+                  "label": "3. RA-DV radiatorafsluiter",
+                  "detail": "Iedere radiator krijgt deze dynamische afsluiter, die voorinstelling én drukverschilregeling combineert."
+                },
+                {
+                  "label": "4. Thermostatisch regelelement",
+                  "detail": "Voorziet de bewoner van automatische temperatuurregeling, net als bij RA-N/ASV."
+                }
+              ]
+            },
+            {
+              "type": "slider",
+              "title": "Schuif het beschikbare drukverschil over de radiator",
+              "unit": "kPa",
+              "min": 0,
+              "max": 80,
+              "step": 1,
+              "default": 30,
+              "threshold": 60,
+              "belowText": "De ingestelde volumestroom blijft gehandhaafd - de RA-DV houdt het drukverschil over de voorinstelling zelf constant.",
+              "aboveText": "Let op: boven 60 kPa kan de RA-DV de volumestroom niet langer garanderen. Controleer de pompinstelling of leidingdimensionering.",
+              "text": "Tot een Δp van 60 kPa blijft de ingestelde volumestroom gehandhaafd."
+            },
+            {
+              "type": "text",
+              "text": "Let op het maximale radiatorvermogen: 3000 W of 4500 W aan radiatorafgifte, afhankelijk van het temperatuurtraject van de installatie."
+            }
+          ],
+          "quiz": {
+            "question": "Tot welk drukverschil blijft de ingestelde volumestroom bij een RA-DV gehandhaafd?",
+            "answers": [
+              {
+                "text": "60 kPa",
+                "correct": true
+              },
+              {
+                "text": "6 kPa",
+                "correct": false
+              },
+              {
+                "text": "600 kPa",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Correct.",
+            "feedbackWrong": "Niet juist. Dat is 60 kPa."
+          }
+        },
+        {
+          "id": "thermostatische-bediening",
+          "number": 22,
+          "name": "Selectie van thermostatische bediening",
+          "summary": "Kies het juiste regelelement, zodat de ruimtetemperatuur correct wordt gemeten.",
+          "learn": [
+            "Ingebouwde voeler, voeler op afstand, voeler en bediening op afstand",
+            "Elektronische bediening",
+            "Welke situatie vraagt om welk type"
+          ],
+          "features": [
+            "Interactieve situatiekaarten"
+          ],
+          "xp": 55,
+          "content": [
+            {
+              "type": "text",
+              "text": "De keuze van het regelelement is misschien wel het meest onderschatte aspect bij de aanschaf van een radiatorthermostaat. Voor een goede werking moet de ruimtetemperatuur correct worden gemeten."
+            },
+            {
+              "type": "click-reveal",
+              "title": "Klik een situatie aan voor het juiste advies",
+              "entries": [
+                {
+                  "label": "De radiator staat vrij in de ruimte",
+                  "detail": "Ingebouwde voeler volstaat (bijv. type RA2980, art.nr. 013G2980) - de voeler meet de omgevingstemperatuur rechtstreeks bij de radiator."
+                },
+                {
+                  "label": "De radiator staat achter een gordijn, bank of ombouw",
+                  "detail": "Voeler op afstand (bijv. type RA2982, art.nr. 013G2982, 2 meter capillair) - zo meet je de echte kamertemperatuur in plaats van de temperatuur achter de ombouw."
+                },
+                {
+                  "label": "De radiator is moeilijk bereikbaar om te bedienen",
+                  "detail": "Voeler en bediening op afstand (type RA5062/RA5065/RA5068, 2 of 5 meter capillair) - zowel meting als bediening op een toegankelijke plek."
+                },
+                {
+                  "label": "De bewoner wil een tijdschema en bediening via smartphone",
+                  "detail": "Elektronische bediening (bijv. Danfoss Eco) - comfortabel en voorkomt verspilling door geprogrammeerde verwarmingstijden."
+                }
+              ]
+            }
+          ],
+          "quiz": {
+            "question": "Een radiator staat volledig weggewerkt achter een kastombouw. Welk regelelement past het beste?",
+            "answers": [
+              {
+                "text": "Voeler op afstand",
+                "correct": true
+              },
+              {
+                "text": "Ingebouwde voeler",
+                "correct": false
+              },
+              {
+                "text": "Maakt niet uit",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Juist - zo wordt de echte kamertemperatuur gemeten.",
+            "feedbackWrong": "Niet optimaal: een ingebouwde voeler meet dan de temperatuur in de ombouw, niet de kamer."
+          }
+        },
+        {
+          "id": "radiatorafsluiters-overzicht",
+          "number": 23,
+          "name": "Radiatorafsluiters en inregelvoorzieningen",
+          "summary": "De uitvoeringen van RA-N/RA-DV afsluiters en de voorzieningen per strang of woning.",
+          "learn": [
+            "Uitvoeringen: recht, haaks, dubbel haaks",
+            "RA-N vs RA-DV per DN-maat",
+            "ASV-PV en MSV-BD per strang/woning"
+          ],
+          "features": [
+            "Interactief overzicht uitvoeringen"
+          ],
+          "xp": 55,
+          "content": [
+            {
+              "type": "text",
+              "text": "Per radiator kies je een voorinstelbare afsluiter type RA-N of een dynamische afsluiter type RA-DV, in een uitvoering die past bij de richting van de leidingaansluiting."
+            },
+            {
+              "type": "click-reveal",
+              "title": "Klik een uitvoering aan",
+              "entries": [
+                {
+                  "label": "Recht (of recht + 90° bocht)",
+                  "detail": "Voor een leiding die recht uit de vloer of muur onder de radiator komt. Voor DN15 is een losse 90° bocht leverbaar (art.nr. 013G3100)."
+                },
+                {
+                  "label": "Haaks",
+                  "detail": "Voor een leiding die vanuit de zijkant van de radiator komt."
+                },
+                {
+                  "label": "Haaks UK / Haaks verkeerd",
+                  "detail": "Spiegelbeelduitvoering van 'haaks', voor de andere aansluitrichting."
+                },
+                {
+                  "label": "Dubbel haaks links / rechts",
+                  "detail": "Beide aansluitingen (aanvoer en retour) bevinden zich aan dezelfde kant van de radiator."
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "title": "RA-N en RA-DV per buisdiameter",
+              "headers": [
+                "Buisdiameter",
+                "DN-maat"
+              ],
+              "rows": [
+                [
+                  "12 mm",
+                  "DN10 · 3/8\""
+                ],
+                [
+                  "15 mm",
+                  "DN15 · 1/2\""
+                ],
+                [
+                  "22 mm",
+                  "DN20 · 3/4\""
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Voorzieningen per strang of woning (bij methode ASV/MSV)",
+              "items": [
+                "ASV-PV: drukverschilregelaar, leverbaar van DN15 t/m DN50 - inclusief capillaire meetleiding die op de aanvoerleiding wordt aangesloten (optioneel via een ASV-BD partnerafsluiter)",
+                "MSV-BD: handbediende inregelafsluiter, eveneens leverbaar van DN15 t/m DN50"
+              ]
+            }
+          ],
+          "quiz": {
+            "question": "Beide aansluitingen van de radiator zitten aan dezelfde kant. Welke uitvoering radiatorafsluiter kies je?",
+            "answers": [
+              {
+                "text": "Dubbel haaks (links of rechts)",
+                "correct": true
+              },
+              {
+                "text": "Recht",
+                "correct": false
+              },
+              {
+                "text": "Haaks UK",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt, dat is precies waarvoor de dubbel haakse uitvoering bedoeld is.",
+            "feedbackWrong": "Niet juist. Kijk naar de uitvoering waarbij beide aansluitingen aan één kant zitten."
+          }
+        },
+        {
+          "id": "pompinstellingen-optimaliseren",
+          "number": 24,
+          "name": "Pompinstellingen en warmteopwekking optimaliseren",
+          "summary": "De stooklijn en de juiste pompcurve dragen bij aan een energiezuinige installatie.",
+          "learn": [
+            "Energetisch optimale stooklijn",
+            "Constant toerental vs proportionele vs constante druk",
+            "Welke instelling past bij een goed ingeregelde installatie"
+          ],
+          "features": [
+            "Interactieve vergelijking pompcurves"
+          ],
+          "xp": 55,
+          "content": [
+            {
+              "type": "text",
+              "text": "De stooklijn zorgt voor de juiste balans tussen het aanbod van warmte en de werkelijke warmtebehoefte, afhankelijk van de buitentemperatuur. In veel gebouwen staat de aanvoertemperatuur bijna het hele stookseizoen onnodig hoog, wat leidt tot warmteverlies via leidingen en een lager rendement van ketel of warmtepomp."
+            },
+            {
+              "type": "select-slider",
+              "title": "Schuif door de pompinstellingen",
+              "options": [
+                {
+                  "label": "Constant toerental",
+                  "detail": "Oudere pompen met (vaak handmatig instelbare) vaste standen. Het drukverschil is sterk afhankelijk van de volumestroom: bij lage volumestroom een hoog drukverschil (kan ruisend geluid geven), bij hoge volumestroom juist een laag drukverschil - met kans op tekort bij radiatoren ver van de pomp."
+                },
+                {
+                  "label": "Proportionele druk",
+                  "detail": "Het pomptoerental wordt geregeld op basis van drukverschil én volumestroom. Bij lagere volumestroom (meer radiatoren dicht) wordt het drukverschil automatisch iets lager geregeld. Wordt in slecht ingeregelde installaties soms gebruikt om geluidsklachten te verminderen."
+                },
+                {
+                  "label": "Constante druk",
+                  "detail": "De pomp regelt een constante druk, ongeacht de volumestroom. Deze instelling past het beste bij een goed ingeregelde installatie."
+                }
+              ],
+              "text": "Let op het verschil in gedrag: bij constant toerental verandert Δp sterk mee met qv, bij constante druk blijft Δp gelijk."
+            },
+            {
+              "type": "text",
+              "text": "Bij moderne cv-ketels in woningen bepaalt de elektronica in de ketel het pomptoerental automatisch. In grotere gebouwen wordt vaker gekozen voor proportionele of constante drukregeling."
+            }
+          ],
+          "quiz": {
+            "question": "Welke pompinstelling kan in een slecht ingeregelde installatie geluidsklachten maskeren, in plaats van de oorzaak op te lossen?",
+            "answers": [
+              {
+                "text": "Proportionele druk (lager ingesteld om geluid te verminderen)",
+                "correct": true
+              },
+              {
+                "text": "Constante druk",
+                "correct": false
+              },
+              {
+                "text": "Geen enkele pompinstelling kan dit",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt - de echte oplossing is goed inregelen, niet de pompdruk verlagen.",
+            "feedbackWrong": "Niet juist. Dit wordt in de praktijk gedaan met proportionele druk."
+          }
+        }
+      ]
     }
   ],
   "gamification": {

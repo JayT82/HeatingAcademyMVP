@@ -13,3 +13,12 @@
 .formula-block,.example-block{background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 16px}
 .formula{font-size:1.1rem;font-weight:600;color:#14264b;margin:8px 0}
 .primary.hidden{display:none}
+.click-reveal{background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:16px;margin:0 0 16px}
+.reveal-items{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.reveal-item{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;font-size:.9rem;text-align:left}
+.reveal-item.active{background:#14264b;color:#fff;border-color:#14264b}
+.reveal-detail{color:var(--muted);line-height:1.6;margin:10px 0 0}
+.slider-row{display:flex;align-items:center;gap:14px;margin:10px 0}
+.slider-row input[type=range]{flex:1}
+.slider-value{font-weight:700;color:#14264b;min-width:70px;text-align:right}
+.slider-output{color:var(--muted);line-height:1.6;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:0}

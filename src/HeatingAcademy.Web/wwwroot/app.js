@@ -13,14 +13,46 @@ function renderBlock(b){
   if(b.type==='table')return `${b.title?`<h4>${escHtml(b.title)}</h4>`:''}<table class="content-table"><thead><tr>${b.headers.map(h=>`<th>${escHtml(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r=>`<tr>${r.map(c=>`<td>${escHtml(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   if(b.type==='formula')return `<div class="formula-block">${b.title?`<h4>${escHtml(b.title)}</h4>`:''}<p class="formula">${escHtml(b.formula)}</p><table class="content-table"><tbody>${b.vars.map(v=>`<tr><td>${escHtml(v.symbol)}</td><td>${escHtml(v.desc)}</td><td>${escHtml(v.unit)}</td></tr>`).join('')}</tbody></table>${b.text?`<p>${escHtml(b.text)}</p>`:''}</div>`;
   if(b.type==='example')return `<div class="example-block">${b.title?`<h4>${escHtml(b.title)}</h4>`:''}<p>${escHtml(b.text)}</p><p class="formula">${escHtml(b.result)}</p></div>`;
+  if(b.type==='click-reveal')return `<div class="click-reveal" data-block="${b._idx}">${b.title?`<h4>${escHtml(b.title)}</h4>`:''}${b.text?`<p>${escHtml(b.text)}</p>`:''}<div class="reveal-items">${b.entries.map((e,i)=>`<button class="reveal-item" data-entry="${i}">${escHtml(e.label)}</button>`).join('')}</div><p class="reveal-detail" aria-live="polite">${b.entries.length?escHtml(b.entries[0].detail):''}</p></div>`;
+  if(b.type==='slider')return `<div class="slider-block" data-block="${b._idx}">${b.title?`<h4>${escHtml(b.title)}</h4>`:''}${b.text?`<p>${escHtml(b.text)}</p>`:''}<div class="slider-row"><input type="range" min="${b.min}" max="${b.max}" step="${b.step}" value="${b.default}" class="slider-input"><span class="slider-value">${b.default} ${escHtml(b.unit||'')}</span></div><p class="slider-output" aria-live="polite">${escHtml(b.default<=b.threshold?b.belowText:b.aboveText)}</p></div>`;
+  if(b.type==='select-slider')return `<div class="slider-block" data-block="${b._idx}">${b.title?`<h4>${escHtml(b.title)}</h4>`:''}${b.text?`<p>${escHtml(b.text)}</p>`:''}<div class="slider-row"><input type="range" min="0" max="${b.options.length-1}" step="1" value="0" class="select-slider-input"><span class="slider-value">${escHtml(b.options[0].label)}</span></div><p class="slider-output" aria-live="polite">${escHtml(b.options[0].detail)}</p></div>`;
   return '';
+}
+function wireInteractiveBlocks(container,m){
+  (m.content||[]).forEach((b,idx)=>{
+    if(b.type==='click-reveal'){
+      const el=container.querySelector(`.click-reveal[data-block="${idx}"]`);
+      if(!el)return;
+      const detail=el.querySelector('.reveal-detail');
+      el.querySelectorAll('.reveal-item').forEach(btn=>btn.onclick=()=>{
+        el.querySelectorAll('.reveal-item').forEach(x=>x.classList.remove('active'));
+        btn.classList.add('active');
+        detail.textContent=b.entries[+btn.dataset.entry].detail;
+      });
+      el.querySelector('.reveal-item')?.classList.add('active');
+    }
+    if(b.type==='slider'){
+      const el=container.querySelector(`.slider-block[data-block="${idx}"]`);
+      if(!el)return;
+      const input=el.querySelector('.slider-input'),val=el.querySelector('.slider-value'),out=el.querySelector('.slider-output');
+      input.oninput=()=>{const v=+input.value;val.textContent=`${v} ${b.unit||''}`;out.textContent=v<=b.threshold?b.belowText:b.aboveText};
+    }
+    if(b.type==='select-slider'){
+      const el=container.querySelector(`.slider-block[data-block="${idx}"]`);
+      if(!el)return;
+      const input=el.querySelector('.select-slider-input'),val=el.querySelector('.slider-value'),out=el.querySelector('.slider-output');
+      input.oninput=()=>{const o=b.options[+input.value];val.textContent=o.label;out.textContent=o.detail};
+    }
+  });
 }
 function renderGenericLesson(m){
   document.querySelector('#dashboard').classList.add('hidden');
   lesson.classList.remove('hidden');
   const doneKey=`lesson-${m.id}-done`;
   const quizHtml=m.quiz?`<div class="quiz"><span class="eyebrow">Kennischeck</span><h3>${escHtml(m.quiz.question)}</h3><div class="answers">${m.quiz.answers.map((a,i)=>`<button data-answer="${a.correct?'yes':'no'}" data-index="${i}">${escHtml(a.text)}</button>`).join('')}</div><p id="quizFeedback" aria-live="polite"></p><button id="completeLesson" class="primary ${localStorage.getItem(doneKey)?'':'hidden'}">${localStorage.getItem(doneKey)?'Les voltooid ✓':`Les afronden · +${m.xp} XP`}</button></div>`:`<button id="completeLesson" class="primary">${localStorage.getItem(doneKey)?'Les voltooid ✓':`Les afronden · +${m.xp} XP`}</button>`;
-  lesson.innerHTML=`<button class="back">← Terug naar curriculum</button><span class="eyebrow">Module ${m.number}</span><h2>${escHtml(m.name)}</h2><p>${escHtml(m.summary)}</p><div class="lesson-content">${(m.content||[]).map(renderBlock).join('')}</div>${quizHtml}`;
+  const blocks=(m.content||[]).map((b,i)=>({...b,_idx:i}));
+  lesson.innerHTML=`<button class="back">← Terug naar curriculum</button><span class="eyebrow">Module ${m.number}</span><h2>${escHtml(m.name)}</h2><p>${escHtml(m.summary)}</p><div class="lesson-content">${blocks.map(renderBlock).join('')}</div>${quizHtml}`;
+  wireInteractiveBlocks(lesson,m);
   if(m.id==='dynamisch-inregelen'){
     lesson.insertAdjacentHTML('beforeend',`<section class="simulator"><span class="eyebrow">Systeemlab · twee radiatoren</span><h3>Waarom verandert de verdeling als de vraag verandert?</h3><p>Je ziet een vereenvoudigd tweeradiatorcircuit. Pas instellingen aan en volg wat er gebeurt met beide radiatoren wanneer de andere radiator minder water vraagt.</p><div class="scenario-row"><span>Start met een situatie:</span><button data-scenario="balanced">Redelijk in balans</button><button data-scenario="noise">Suizende radiator</button><button data-scenario="cold">Radiator blijft koud</button></div><div class="prediction"><label for="prediction">Voorspel eerst: wat gebeurt er met radiator 1 als radiator 2 bijna sluit?</label><select id="prediction"><option value="">Kies je voorspelling…</option><option value="more">Er gaat relatief meer water door radiator 1</option><option value="same">De verdeling blijft precies gelijk</option><option value="less">Er gaat minder water door radiator 1</option></select><span id="predictionFeedback" aria-live="polite"></span></div><div class="sim-controls"><label>Pompdruk <output id="pumpOut">20 kPa</output><input id="pumpSlider" type="range" min="5" max="40" value="20"></label><label>Radiator 1 · klep <output id="valve1Out">65%</output><input id="valve1Slider" type="range" min="10" max="100" value="65"></label><label>Radiator 2 · klep <output id="valve2Out">65%</output><input id="valve2Slider" type="range" min="0" max="100" value="65"></label><label>Regeling<select id="modeSelect"><option value="static">Statisch ingeregeld</option><option value="dynamic">Dynamische drukregeling</option></select></label></div><div class="radiator-results"><article class="radiator-result"><div class="result-heading"><span>Radiator 1</span><strong id="flow1Value">—</strong></div><div class="flow-track"><div id="flow1Fill"></div></div><div class="result-tags"><span id="heat1">Warmteafgifte: —</span><span id="noise1">Geluid: —</span></div></article><article class="radiator-result"><div class="result-heading"><span>Radiator 2</span><strong id="flow2Value">—</strong></div><div class="flow-track"><div id="flow2Fill"></div></div><div class="result-tags"><span id="heat2">Warmteafgifte: —</span><span id="noise2">Geluid: —</span></div></article></div><div class="system-readout"><strong id="systemState">Systeemgedrag</strong><p id="simExplanation" aria-live="polite"></p></div><p class="model-note">Leermodel: de balken tonen relatieve ontwerpvolumestroom. Echte installaties hangen ook af van leidingweerstand, radiatorvermogen, temperatuur en de gekozen afsluiterinstelling.</p></section>`);
     const pump=lesson.querySelector('#pumpSlider'),v1=lesson.querySelector('#valve1Slider'),v2=lesson.querySelector('#valve2Slider'),mode=lesson.querySelector('#modeSelect');
