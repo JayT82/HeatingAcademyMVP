@@ -9,16 +9,166 @@
           "number": 1,
           "name": "Hoe werkt een verwarmingssysteem?",
           "summary": "Herken de hoofdonderdelen en hun functie.",
-          "learn": [ "Warmteopwekker", "Ketel", "Warmtepomp", "Radiatoren", "Aanvoerleiding", "Retourleiding", "Circulatiepomp", "Expansievat" ],
-          "features": [ "Interactieve installatie-tekening", "Onderdelen aanklikken", "Naam + functie tonen", "Quiz" ]
+          "learn": [
+            "Warmteopwekker",
+            "Ketel",
+            "Warmtepomp",
+            "Radiatoren",
+            "Aanvoerleiding",
+            "Retourleiding",
+            "Circulatiepomp",
+            "Expansievat"
+          ],
+          "features": [
+            "Interactieve installatie-tekening",
+            "Onderdelen aanklikken",
+            "Naam + functie tonen",
+            "Quiz"
+          ],
+          "xp": 50
         },
         {
           "id": "basisbegrippen",
           "number": 2,
           "name": "Basisbegrippen",
           "summary": "De taal van waterzijdig inregelen: qv, ΔT, ΔP, vermogen, Kv en Kvs.",
-          "learn": [ "qv", "ΔT", "ΔP", "Vermogen", "Kv", "Kvs" ],
-          "features": [ "Flashcards", "Woordenschat trainer", "Sleep de definitie naar het juiste begrip" ]
+          "learn": [
+            "qv",
+            "ΔT",
+            "ΔP",
+            "Vermogen",
+            "Kv",
+            "Kvs"
+          ],
+          "features": [
+            "Flashcards",
+            "Woordenschat trainer",
+            "Sleep de definitie naar het juiste begrip"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Waterzijdig inregelen betekent dat door iedere afnemer (radiator) precies de hoeveelheid water stroomt die nodig is om de gewenste warmte af te geven - en ook niet meer dan dat."
+            },
+            {
+              "type": "list",
+              "title": "Twee manieren van inregelen",
+              "items": [
+                "Statisch inregelen: de ingeregelde maximum doorlaat (Kv-waarde) wordt ingesteld op basis van een vast drukverschil. Bij veranderingen in warmtebehoefte stroomt onnodig veel water over de nog openstaande radiatoren.",
+                "Dynamisch inregelen: een drukverschilregeling per radiator of groep zorgt dat het drukverschil over de ingeregelde doorlaat gelijk blijft, in zowel vol- als deellast."
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Grootheden, eenheden en symbolen",
+              "headers": [
+                "Symbool",
+                "Omschrijving",
+                "Eenheid"
+              ],
+              "rows": [
+                [
+                  "Δp",
+                  "Drukverschil",
+                  "Pa"
+                ],
+                [
+                  "T",
+                  "Temperatuur",
+                  "°C"
+                ],
+                [
+                  "ΔT",
+                  "Temperatuurverschil",
+                  "K"
+                ],
+                [
+                  "qv",
+                  "Volumestroom",
+                  "l/h"
+                ],
+                [
+                  "ρ",
+                  "Soortelijke massa",
+                  "kg/m³"
+                ],
+                [
+                  "c",
+                  "Soortelijke warmte",
+                  "J/(kg·K)"
+                ],
+                [
+                  "P",
+                  "Vermogen",
+                  "W"
+                ],
+                [
+                  "Kv-waarde",
+                  "Volumestroom door (radiator)afsluiter bij een inregelstand en 1 bar drukverschil",
+                  "(m³/h)/bar"
+                ],
+                [
+                  "Kvs-waarde",
+                  "Volumestroom door (radiator)afsluiter bij volledig geopende stand en 1 bar drukverschil",
+                  "(m³/h)/bar"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "title": "Omrekentabel drukverschil",
+              "headers": [
+                "Eenheid",
+                "Pa",
+                "kPa",
+                "Bar",
+                "mBar"
+              ],
+              "rows": [
+                [
+                  "1 Pa",
+                  "1",
+                  "0,001",
+                  "0,00001",
+                  "0,01"
+                ],
+                [
+                  "1 kPa",
+                  "1000",
+                  "1",
+                  "0,01",
+                  "10"
+                ],
+                [
+                  "1 Bar",
+                  "100.000",
+                  "100",
+                  "1",
+                  "1000"
+                ]
+              ]
+            }
+          ],
+          "quiz": {
+            "question": "Wat is het verschil tussen de Kv-waarde en de Kvs-waarde?",
+            "answers": [
+              {
+                "text": "Kv geldt bij een gekozen inregelstand, Kvs bij de volledig geopende afsluiter",
+                "correct": true
+              },
+              {
+                "text": "Kv is de eenheid, Kvs is het symbool",
+                "correct": false
+              },
+              {
+                "text": "Er is geen verschil, het zijn synoniemen",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Precies. Kvs is de Kv-waarde bij volledig open afsluiter.",
+            "feedbackWrong": "Niet helemaal. Kv hoort bij de ingestelde stand, Kvs bij volledig open."
+          },
+          "xp": 50
         }
       ]
     },
@@ -31,16 +181,190 @@
           "number": 3,
           "name": "Radiatoren herkennen",
           "summary": "Leer typen 10, 11, 20, 21, 22 en 33 herkennen.",
-          "learn": [ "Type 10", "Type 11", "Type 20", "Type 21", "Type 22", "Type 33" ],
-          "features": [ "Fotoherkenning", "Welke radiator zie je?", "Examensimulator" ]
+          "learn": [
+            "Type 10",
+            "Type 11",
+            "Type 20",
+            "Type 21",
+            "Type 22",
+            "Type 33"
+          ],
+          "features": [
+            "Fotoherkenning",
+            "Welke radiator zie je?",
+            "Examensimulator"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Paneelradiatoren worden aangeduid met een typenummer dat aangeeft uit hoeveel platen en convectorstroken de radiator is opgebouwd."
+            },
+            {
+              "type": "table",
+              "title": "Radiatortypen",
+              "headers": [
+                "Type",
+                "Opbouw"
+              ],
+              "rows": [
+                [
+                  "10",
+                  "1 paneel, geen convectorstroken"
+                ],
+                [
+                  "11",
+                  "1 paneel, 1 convectorstrook"
+                ],
+                [
+                  "20",
+                  "2 panelen, geen convectorstroken"
+                ],
+                [
+                  "21",
+                  "2 panelen, 1 convectorstrook"
+                ],
+                [
+                  "22",
+                  "2 panelen, 2 convectorstroken"
+                ],
+                [
+                  "33",
+                  "3 panelen, 3 convectorstroken"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Hoe meer panelen en convectorstroken, hoe groter het vermogen van de radiator bij gelijke afmetingen."
+            }
+          ],
+          "quiz": {
+            "question": "Een radiator met 2 panelen en 2 convectorstroken heeft typenummer...",
+            "answers": [
+              {
+                "text": "22",
+                "correct": true
+              },
+              {
+                "text": "20",
+                "correct": false
+              },
+              {
+                "text": "11",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt! Type 22 = 2 panelen + 2 convectorstroken.",
+            "feedbackWrong": "Niet juist. Het eerste cijfer is het aantal panelen, het tweede het aantal convectorstroken."
+          },
+          "xp": 50
         },
         {
           "id": "radiatorvermogen",
           "number": 4,
           "name": "Radiatorvermogen bepalen",
           "summary": "Meet hoogte en lengte, bepaal type en vermogen.",
-          "learn": [ "Hoogte meten", "Lengte meten", "Type bepalen" ],
-          "features": [ "Virtuele meetlint simulator", "Radiator configurator", "Vermogenscalculator" ]
+          "learn": [
+            "Hoogte meten",
+            "Lengte meten",
+            "Type bepalen"
+          ],
+          "features": [
+            "Virtuele meetlint simulator",
+            "Radiator configurator",
+            "Vermogenscalculator"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Bij nieuwbouw is het benodigde radiatorvermogen per m² zorgvuldig berekend. Bij bestaande installaties is het vermogen vaak onbekend en kan het worden benaderd met het bouwjaar."
+            },
+            {
+              "type": "table",
+              "title": "Verwarmingscapaciteit per bouwjaar",
+              "headers": [
+                "Bouwjaar",
+                "Verwarmingscapaciteit per m² [W/m²]"
+              ],
+              "rows": [
+                [
+                  "1946 - 1964",
+                  "140"
+                ],
+                [
+                  "1965 - 1974",
+                  "130"
+                ],
+                [
+                  "1975 - 1982",
+                  "120"
+                ],
+                [
+                  "1983 - 1991",
+                  "115"
+                ],
+                [
+                  "1992 - 2004",
+                  "105"
+                ],
+                [
+                  "2005 - 2009",
+                  "100"
+                ],
+                [
+                  "2010 - 2015",
+                  "85"
+                ]
+              ]
+            },
+            {
+              "type": "formula",
+              "title": "Benodigd radiatorvermogen per kamer",
+              "formula": "Vloeroppervlakte × Verwarmingscapaciteit per m² = Benodigd radiatorvermogen",
+              "vars": [
+                {
+                  "symbol": "Vloeroppervlakte",
+                  "desc": "lengte × breedte van de kamer",
+                  "unit": "m²"
+                },
+                {
+                  "symbol": "Verwarmingscapaciteit",
+                  "desc": "uit de tabel bij bouwjaar",
+                  "unit": "W/m²"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Rekenvoorbeeld",
+              "text": "Een woning uit 1978 heeft een woonkamer van 5 meter lang en 4,5 meter breed.",
+              "result": "5 m × 4,5 m × 120 W/m² = 2700 W"
+            },
+            {
+              "type": "text",
+              "text": "De gratis Danfoss Installer App berekent dit automatisch op basis van radiatorafmetingen en type."
+            }
+          ],
+          "quiz": {
+            "question": "Een kamer van 4 bij 3 meter in een huis uit 1990 (115 W/m²). Wat is het benodigde vermogen?",
+            "answers": [
+              {
+                "text": "1380 W",
+                "correct": true
+              },
+              {
+                "text": "1150 W",
+                "correct": false
+              },
+              {
+                "text": "920 W",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Juist: 4 × 3 × 115 = 1380 W.",
+            "feedbackWrong": "Nog niet goed. Reken: oppervlakte (4 × 3 m²) × 115 W/m²."
+          },
+          "xp": 50
         }
       ]
     },
@@ -53,24 +377,274 @@
           "number": 5,
           "name": "Volumestroom berekenen",
           "summary": "Bereken qv met qv = (0.86 × P) / ΔT.",
-          "learn": [ "Vermogen P", "Temperatuurverschil ΔT", "Eenheden" ],
-          "features": [ "Invoerscherm", "Stap-voor-stap uitleg", "Oefenopgaven", "Examenvragen" ]
+          "learn": [
+            "Vermogen P",
+            "Temperatuurverschil ΔT",
+            "Eenheden"
+          ],
+          "features": [
+            "Invoerscherm",
+            "Stap-voor-stap uitleg",
+            "Oefenopgaven",
+            "Examenvragen"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "De volumestroom qv is de stroming van cv-water, uitgedrukt in de hoeveelheid per tijdseenheid (meestal liters per uur)."
+            },
+            {
+              "type": "formula",
+              "title": "Volledige formule",
+              "formula": "qv = Pradiator / (ρ × c × (Taanvoer - Tretour))",
+              "vars": [
+                {
+                  "symbol": "qv",
+                  "desc": "volumestroom",
+                  "unit": "m³/s"
+                },
+                {
+                  "symbol": "Pradiator",
+                  "desc": "radiatorvermogen",
+                  "unit": "W"
+                },
+                {
+                  "symbol": "ρ",
+                  "desc": "soortelijke massa",
+                  "unit": "998 kg/m³"
+                },
+                {
+                  "symbol": "c",
+                  "desc": "soortelijke warmte",
+                  "unit": "4190 J/(kg·K)"
+                }
+              ]
+            },
+            {
+              "type": "formula",
+              "title": "Vereenvoudigde formule",
+              "formula": "qv = (0,86 × Pradiator) / ΔT",
+              "vars": [
+                {
+                  "symbol": "qv",
+                  "desc": "volumestroom",
+                  "unit": "l/h"
+                },
+                {
+                  "symbol": "Pradiator",
+                  "desc": "radiatorvermogen",
+                  "unit": "W"
+                },
+                {
+                  "symbol": "ΔT",
+                  "desc": "verschil tussen Taanvoer en Tretour",
+                  "unit": "K"
+                }
+              ],
+              "text": "Deze vereenvoudigde formule gebruik je in de praktijk."
+            },
+            {
+              "type": "example",
+              "title": "Rekenvoorbeeld",
+              "text": "Een radiator van 10.000 W bij ΔT van 20K.",
+              "result": "qv = (0,86 × 10.000) / 20 = 430 l/h"
+            }
+          ],
+          "quiz": {
+            "question": "Een radiator van 1500 W met ΔT van 15K. Wat is qv (afgerond)?",
+            "answers": [
+              {
+                "text": "86 l/h",
+                "correct": true
+              },
+              {
+                "text": "129 l/h",
+                "correct": false
+              },
+              {
+                "text": "1500 l/h",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt: (0,86 × 1500) / 15 = 86 l/h.",
+            "feedbackWrong": "Niet juist. Gebruik qv = (0,86 × P) / ΔT."
+          },
+          "xp": 50
         },
         {
           "id": "kv-waarde",
           "number": 6,
           "name": "Kv-waarde berekenen",
           "summary": "Bereken Kv met Kv = qv / √Δp.",
-          "learn": [ "Volumestroom qv", "Drukverschil Δp", "Kvs selecteren" ],
-          "features": [ "Calculator", "Uitleg per stap", "Automatische feedback" ]
+          "learn": [
+            "Volumestroom qv",
+            "Drukverschil Δp",
+            "Kvs selecteren"
+          ],
+          "features": [
+            "Calculator",
+            "Uitleg per stap",
+            "Automatische feedback"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "De Kv-waarde geeft aan hoeveel water (m³/h) door een (radiator)afsluiter stroomt bij een drukverschil van 1 bar in een bepaalde inregelstand."
+            },
+            {
+              "type": "formula",
+              "title": "Formule Kv-waarde",
+              "formula": "Kv = qv / √Δp",
+              "vars": [
+                {
+                  "symbol": "qv",
+                  "desc": "volumestroom",
+                  "unit": "m³/h"
+                },
+                {
+                  "symbol": "Δp",
+                  "desc": "drukverschil",
+                  "unit": "bar"
+                }
+              ],
+              "text": "Let op de eenheden: qv in m³/h en Δp in bar, niet in kPa."
+            },
+            {
+              "type": "example",
+              "title": "Rekenvoorbeeld",
+              "text": "qv = 0,43 m³/h bij een drukverschil van 10 kPa (= 0,1 bar).",
+              "result": "Kv = 0,43 / √0,1 ≈ 1,36 (m³/h)/bar"
+            },
+            {
+              "type": "text",
+              "text": "De Kvs-waarde is de Kv-waarde bij de volledig geopende afsluiter en bepaalt de maximale doorlaat van het type afsluiter."
+            }
+          ],
+          "quiz": {
+            "question": "Bij de Kv-formule moet Δp worden ingevuld in welke eenheid?",
+            "answers": [
+              {
+                "text": "bar",
+                "correct": true
+              },
+              {
+                "text": "kPa",
+                "correct": false
+              },
+              {
+                "text": "Pa",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Juist, reken kPa eerst om naar bar (delen door 100).",
+            "feedbackWrong": "Niet juist, de formule werkt met Δp in bar."
+          },
+          "xp": 50
         },
         {
           "id": "correctiefactoren",
           "number": 7,
           "name": "Correctiefactoren",
           "summary": "Kies de juiste radiator voor verschillende woningen.",
-          "learn": [ "Oude woning", "Nieuwe woning", "Lage temperatuur verwarming" ],
-          "features": [ "Correctiefactor calculator", "Praktijkcases", "Welke radiator moet je kiezen?" ]
+          "learn": [
+            "Oude woning",
+            "Nieuwe woning",
+            "Lage temperatuur verwarming"
+          ],
+          "features": [
+            "Correctiefactor calculator",
+            "Praktijkcases",
+            "Welke radiator moet je kiezen?"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Radiatoren worden getest volgens norm EN-442 bij Taanvoer 75°C, Tretour 65°C en een ruimtetemperatuur van 20°C. Bij een afwijkend temperatuurtraject (bijvoorbeeld lage temperatuur verwarming) wordt een correctiefactor toegepast."
+            },
+            {
+              "type": "table",
+              "title": "Correctiefactoren",
+              "headers": [
+                "Taanvoer",
+                "Tretour",
+                "Correctiefactor"
+              ],
+              "rows": [
+                [
+                  "75°C",
+                  "65°C",
+                  "1,00 (normconditie)"
+                ],
+                [
+                  "80°C",
+                  "60°C",
+                  "1,01"
+                ],
+                [
+                  "75°C",
+                  "55°C",
+                  "1,17"
+                ],
+                [
+                  "70°C",
+                  "55°C",
+                  "1,25"
+                ],
+                [
+                  "70°C",
+                  "50°C",
+                  "1,37"
+                ],
+                [
+                  "70°C",
+                  "40°C",
+                  "1,73*"
+                ],
+                [
+                  "55°C",
+                  "45°C",
+                  "1,96"
+                ],
+                [
+                  "50°C",
+                  "40°C",
+                  "2,50"
+                ]
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Vermogen van een bestaande radiator bij lagere temperatuur",
+              "text": "Een radiator heeft bij normcondities een vermogen van 2250 W. Bij Taanvoer 70°C / Tretour 55°C hoort correctiefactor 1,25.",
+              "result": "Pradiator = 2250 W / 1,25 = 1800 W"
+            },
+            {
+              "type": "example",
+              "title": "Vermogen van een nieuwe radiator bepalen",
+              "text": "Je hebt 1658 W nodig bij Taanvoer 55°C / Tretour 45°C (correctiefactor 1,96).",
+              "result": "Pradiator = 1658 W × 1,96 = 3250 W → kies een radiator van 3250 W bij normcondities"
+            }
+          ],
+          "quiz": {
+            "question": "Hoe groter het verschil tussen de gewenste en de normtemperatuur (75/65°C), hoe...",
+            "answers": [
+              {
+                "text": "groter de correctiefactor en hoe groter de radiator moet zijn",
+                "correct": true
+              },
+              {
+                "text": "kleiner de correctiefactor",
+                "correct": false
+              },
+              {
+                "text": "minder relevant de correctiefactor wordt",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Correct: bij lage temperatuur verwarming moet de radiator groter zijn.",
+            "feedbackWrong": "Denk aan de tabel: bij 50/40°C is de factor 2,50, veel hoger dan bij 75/65°C."
+          },
+          "xp": 50
         }
       ]
     },
@@ -83,24 +657,228 @@
           "number": 8,
           "name": "Waarom inregelen?",
           "summary": "Herken koude radiatoren, geluid en slechte verdeling.",
-          "learn": [ "Koude radiator", "Geluid", "Energieverlies", "Slechte verdeling" ],
-          "features": [ "Foutanalyse simulator", "Before/After vergelijken" ]
+          "learn": [
+            "Koude radiator",
+            "Geluid",
+            "Energieverlies",
+            "Slechte verdeling"
+          ],
+          "features": [
+            "Foutanalyse simulator",
+            "Before/After vergelijken"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Het Besluit bouwwerken leefomgeving (Bbl) stelt sinds de invoering van de EPBD-richtlijn eisen aan waterzijdig inregelen. Doel: energieprestatie verbeteren en CO₂-uitstoot verminderen."
+            },
+            {
+              "type": "list",
+              "title": "Onderdelen die ingeregeld moeten worden",
+              "items": [
+                "Energetisch optimale stooklijn",
+                "Waterzijdig inregelen van het afgiftesysteem",
+                "Inregelen van het tapwatersysteem"
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Wanneer is inregelen verplicht?",
+              "items": [
+                "Bij vervangen van de warmteopwekker (cv-ketel, warmtepomp, afleverset) wanneer het systeem al over een flowregeling per radiator beschikt",
+                "Bij vervangen van de warmteopwekker wanneer flowregeling per radiator toevoegen niet meer dan 20% meerkosten met zich meebrengt",
+                "Altijd bij nieuwbouw"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Slecht ingeregelde installaties geven herkenbare klachten: radiatoren die niet of nauwelijks warm worden, suizende geluiden bij kranen en afsluiters, en een ongelijke warmteverdeling tussen kamers of verdiepingen."
+            },
+            {
+              "type": "text",
+              "text": "Inregelen draagt ook bij aan een beter energielabel: NTA 8800:2024 beloont dynamische inregelmethoden met een hogere score, omdat zij ook tijdens deellast beter presteren."
+            }
+          ],
+          "quiz": {
+            "question": "Wat is een typisch symptoom van een slecht ingeregelde installatie?",
+            "answers": [
+              {
+                "text": "Radiatoren dichtbij de ketel warm, radiatoren ver weg koud of suizend",
+                "correct": true
+              },
+              {
+                "text": "Alle radiatoren precies even warm, ongeacht de afstand tot de ketel",
+                "correct": false
+              },
+              {
+                "text": "Een lagere energierekening dan verwacht",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt, zonder inregeling stroomt te veel water naar de dichtstbijzijnde radiatoren.",
+            "feedbackWrong": "Niet juist. Zonder inregeling is de verdeling juist ongelijk."
+          },
+          "xp": 50
         },
         {
           "id": "statisch-dynamisch",
           "number": 9,
           "name": "Statisch vs Dynamisch",
           "summary": "Vergelijk RA-N, RA-DV, ASV en MSV.",
-          "learn": [ "RA-N", "RA-DV", "ASV", "MSV" ],
-          "features": [ "Visuele vergelijking", "Animatie van waterstromen", "Besparingssimulator" ]
+          "learn": [
+            "RA-N",
+            "RA-DV",
+            "ASV",
+            "MSV"
+          ],
+          "features": [
+            "Visuele vergelijking",
+            "Animatie van waterstromen",
+            "Besparingssimulator"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "NTA 8800 (norm NEN-EN 14336) beoordeelt vier inregelmethoden op energiebesparing. Hoe dynamischer de methode, hoe hoger de score en de besparing."
+            },
+            {
+              "type": "table",
+              "title": "Beoordeling inregelmethoden volgens NTA 8800",
+              "headers": [
+                "Methode",
+                "Type",
+                "Sterren",
+                "Besparing energie",
+                "Besparing gas"
+              ],
+              "rows": [
+                [
+                  "RA-N",
+                  "Statisch inregelen per radiator",
+                  "★☆☆☆☆☆",
+                  "9 kWh/m²",
+                  "1,02 m³/m²"
+                ],
+                [
+                  "MSV",
+                  "Statisch per radiator + statisch per groep",
+                  "★★☆☆☆☆",
+                  "11 kWh/m²",
+                  "1,25 m³/m²"
+                ],
+                [
+                  "ASV",
+                  "Statisch per radiator + dynamisch per groep",
+                  "★★★☆☆☆",
+                  "14 kWh/m²",
+                  "1,60 m³/m²"
+                ],
+                [
+                  "RA-DV",
+                  "Dynamisch per radiator",
+                  "★★★★★☆",
+                  "15 kWh/m²",
+                  "1,71 m³/m²"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Kenmerken per methode",
+              "items": [
+                "RA-N: voorinstelbare radiatorafsluiter, handmatig op vaste stand ingeregeld",
+                "MSV: handbediende inregelafsluiter per strang of woning, aanvullend op RA-N",
+                "ASV: drukverschilregelaar (ASV-PV) per strang of woning, houdt het drukverschil over de groep constant",
+                "RA-DV: dynamische radiatorafsluiter met geïntegreerde drukverschilregeling per radiator - geen extra componenten in de stijgleiding nodig"
+              ]
+            }
+          ],
+          "quiz": {
+            "question": "Welke methode scoort volgens NTA 8800 het hoogst?",
+            "answers": [
+              {
+                "text": "RA-DV (dynamisch per radiator)",
+                "correct": true
+              },
+              {
+                "text": "RA-N (statisch per radiator)",
+                "correct": false
+              },
+              {
+                "text": "MSV (statisch per groep)",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Juist, RA-DV geeft de hoogste energie- en gasbesparing.",
+            "feedbackWrong": "Niet juist. Kijk naar de tabel: RA-DV heeft 5 sterren en de hoogste besparing."
+          },
+          "xp": 50
         },
         {
           "id": "dynamisch-inregelen",
           "number": 10,
           "name": "Dynamisch Inregelen",
           "summary": "Begrijp drukverschillen en constante volumestroom.",
-          "learn": [ "Drukverschillen", "Constante volumestroom", "Waarom RA-DV slim is" ],
-          "features": [ "Stromingsanimaties", "Live simulatie", "Virtuele installatie" ]
+          "learn": [
+            "Drukverschillen",
+            "Constante volumestroom",
+            "Waarom RA-DV slim is"
+          ],
+          "features": [
+            "Stromingsanimaties",
+            "Live simulatie",
+            "Virtuele installatie"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Er zijn twee manieren om dynamisch in te regelen: methode ASV (per strang/woning) en methode DV (per radiator)."
+            },
+            {
+              "type": "list",
+              "title": "Dynamische methode ASV",
+              "items": [
+                "Iedere radiator krijgt een voorinstelbare afsluiter type RA-N",
+                "Per strang of woning wordt een drukverschilregelaar (ASV-PV) geplaatst in de retourleiding",
+                "De capillaire meetleiding wordt aangesloten op de aanvoerleiding, vaak via een ASV-BD inregelafsluiter",
+                "Voordat het thermostatisch regelelement wordt gemonteerd, wordt eerst de vooraf bepaalde voorinstelling van de RA-N ingesteld"
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Dynamische methode DV",
+              "items": [
+                "Iedere radiator krijgt een RA-DV afsluiter met geïntegreerde drukverschilregelaar",
+                "Geen extra componenten in de stijgleidingen nodig: het systeem is automatisch hydraulisch in balans",
+                "Tot een Δp van 60 kPa blijft de ingestelde volumestroom gehandhaafd",
+                "Houd rekening met het maximale radiatorvermogen: 3000 W of 4500 W, afhankelijk van het temperatuurtraject"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Beide methoden zorgen dat drukvariaties in de installatie (bijvoorbeeld doordat andere radiatoren open- of dichtgaan) niet leiden tot onnodig hoge volumestromen."
+            }
+          ],
+          "quiz": {
+            "question": "Wat is het belangrijkste voordeel van methode RA-DV ten opzichte van ASV?",
+            "answers": [
+              {
+                "text": "Geen extra drukverschilregelaar per strang/woning nodig - de regeling zit al in de radiatorafsluiter",
+                "correct": true
+              },
+              {
+                "text": "RA-DV is goedkoper in aanschaf per radiator",
+                "correct": false
+              },
+              {
+                "text": "RA-DV werkt alleen bij stadsverwarming",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Juist, bij RA-DV is de drukverschilregeling al in elke radiatorafsluiter geïntegreerd.",
+            "feedbackWrong": "Niet helemaal. Het voordeel zit in het wegvallen van losse componenten per strang."
+          },
+          "xp": 50
         }
       ]
     },
@@ -113,16 +891,157 @@
           "number": 11,
           "name": "Radiatorafsluiters",
           "summary": "Herken en kies RA-N, RA-DV, ASV-PV en ASV-BD.",
-          "learn": [ "RA-N", "RA-DV", "ASV-PV", "ASV-BD" ],
-          "features": [ "Fotoquiz", "Onderdelen herkennen", "Welke afsluiter gebruik je?" ]
+          "learn": [
+            "RA-N",
+            "RA-DV",
+            "ASV-PV",
+            "ASV-BD"
+          ],
+          "features": [
+            "Fotoquiz",
+            "Onderdelen herkennen",
+            "Welke afsluiter gebruik je?"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Per radiator kies je een voorinstelbare afsluiter type RA-N (statisch, in combinatie met ASV-PV) of een dynamische afsluiter type RA-DV (volumestroombegrenzing geïntegreerd)."
+            },
+            {
+              "type": "table",
+              "title": "Uitvoeringen radiatorafsluiter",
+              "headers": [
+                "Uitvoering",
+                "Toepassing"
+              ],
+              "rows": [
+                [
+                  "Recht",
+                  "Leiding komt recht uit de vloer of muur onder de radiator"
+                ],
+                [
+                  "Recht + 90° bocht",
+                  "Met extra bocht voor montage op DN15"
+                ],
+                [
+                  "Haaks",
+                  "Leiding komt vanuit de zijkant"
+                ],
+                [
+                  "Haaks UK / Haaks verkeerd",
+                  "Spiegelbeeld-uitvoering voor andere aansluitrichting"
+                ],
+                [
+                  "Dubbel haaks links / rechts",
+                  "Beide aansluitingen aan dezelfde kant"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Belangrijk: het thermostatisch regelelement moet altijd horizontaal geplaatst worden, zodat de warmte van de afsluiter de meting van het element niet beïnvloedt."
+            },
+            {
+              "type": "text",
+              "text": "Voor drukverschilregeling per strang of woning gebruik je de ASV-PV (regelaar) met de ASV-BD (aansluit- en controlepunt in de aanvoerleiding)."
+            }
+          ],
+          "quiz": {
+            "question": "Waarom moet een thermostatisch regelelement altijd horizontaal gemonteerd worden?",
+            "answers": [
+              {
+                "text": "Zodat de warmte van de afsluiter de temperatuurmeting niet beïnvloedt",
+                "correct": true
+              },
+              {
+                "text": "Omdat het er mooier uitziet",
+                "correct": false
+              },
+              {
+                "text": "Omdat het anders lekt",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Correct, verticaal gemonteerd zou de voeler de afsluitertemperatuur meten in plaats van de kamertemperatuur.",
+            "feedbackWrong": "Niet juist, het gaat om een nauwkeurige temperatuurmeting."
+          },
+          "xp": 50
         },
         {
           "id": "thermostatische-regelaars",
           "number": 12,
           "name": "Thermostatische Regelaars",
           "summary": "Kies de juiste voeler of elektronische thermostaat.",
-          "learn": [ "Ingebouwde voeler", "Afstandsvoeler", "Afstandsbediening", "Elektronische thermostaat" ],
-          "features": [ "Keuze-simulator", "Praktijkscenario's" ]
+          "learn": [
+            "Ingebouwde voeler",
+            "Afstandsvoeler",
+            "Afstandsbediening",
+            "Elektronische thermostaat"
+          ],
+          "features": [
+            "Keuze-simulator",
+            "Praktijkscenario's"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Een goede werking van de radiatorthermostaat vereist dat de ruimtetemperatuur correct wordt gemeten. De keuze van het regelelement is daarom belangrijker dan vaak gedacht."
+            },
+            {
+              "type": "table",
+              "title": "Soorten regelelementen",
+              "headers": [
+                "Type",
+                "Omschrijving"
+              ],
+              "rows": [
+                [
+                  "Ingebouwde voeler",
+                  "Meet de temperatuur direct bij de radiator (RA2980 / Aveo standaard)"
+                ],
+                [
+                  "Voeler op afstand",
+                  "Meetvoeler los van de radiator geplaatst, 2 meter kabel (RA2982 / Aveo afstandsvoeler)"
+                ],
+                [
+                  "Voeler en bediening op afstand",
+                  "Zowel meting als bediening op afstand, 2 of 5 meter capillair (RA5062/RA5065/RA5068)"
+                ],
+                [
+                  "Elektronisch (bijv. Danfoss Eco)",
+                  "Bediening via smartphone of tablet, programmeerbaar tijdschema, Bluetooth"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Een afstandsvoeler is vooral nuttig wanneer de radiator wordt afgedekt door gordijnen of een bank, waardoor de ingebouwde voeler een verkeerde temperatuur zou meten."
+            },
+            {
+              "type": "text",
+              "text": "Elektronische thermostaten geven meer controle en comfort via een tijdschema, maar een slecht ingesteld schema kan ook tot meer verspilling leiden in plaats van minder."
+            }
+          ],
+          "quiz": {
+            "question": "Een radiator staat weggewerkt achter een lange gordijn. Welk regelelement kies je het beste?",
+            "answers": [
+              {
+                "text": "Voeler op afstand",
+                "correct": true
+              },
+              {
+                "text": "Ingebouwde voeler",
+                "correct": false
+              },
+              {
+                "text": "Maakt niet uit welk type",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Juist, zo meet je de echte kamertemperatuur in plaats van de temperatuur achter het gordijn.",
+            "feedbackWrong": "Niet optimaal: een ingebouwde voeler zou hier een te hoge temperatuur meten."
+          },
+          "xp": 50
         }
       ]
     },
@@ -135,16 +1054,175 @@
           "number": 13,
           "name": "Pompinstellingen",
           "summary": "Vergelijk toerental, proportionele druk en constante druk.",
-          "learn": [ "Constant toerental", "Proportionele druk", "Constante druk" ],
-          "features": [ "Grafieken", "Simulaties", "Fouten zoeken" ]
+          "learn": [
+            "Constant toerental",
+            "Proportionele druk",
+            "Constante druk"
+          ],
+          "features": [
+            "Grafieken",
+            "Simulaties",
+            "Fouten zoeken"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Het drukverschil in de installatie wordt bepaald door de circulatiepomp. Bij woningen is de pomp meestal geïntegreerd in het cv-toestel; bij woongebouwen kan de gewenste pompcurve worden ingesteld."
+            },
+            {
+              "type": "table",
+              "title": "Pompcurves",
+              "headers": [
+                "Instelling",
+                "Gedrag"
+              ],
+              "rows": [
+                [
+                  "Constant toerental",
+                  "Drukverschil daalt sterk bij toenemende volumestroom (ouder type pomp)"
+                ],
+                [
+                  "Proportionele druk",
+                  "Drukverschil stijgt licht mee met de volumestroom"
+                ],
+                [
+                  "Constante druk",
+                  "Drukverschil blijft gelijk, ongeacht de volumestroom - aanbevolen bij goed ingeregelde installaties"
+                ]
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Praktische richtlijnen",
+              "items": [
+                "Gemiddelde woning met radiatorverwarming: drukverschil van 15-20 kPa is meestal voldoende",
+                "Via het installateursmenu kan de maximale pompcapaciteit worden begrensd: voorkomt onnodig elektriciteitsverbruik en ruisend geluid",
+                "Een drukverschilmeter (bijv. PFM100 met dP-tool) meet direct het beschikbare drukverschil op een RA-N of RA-DV afsluiter"
+              ]
+            }
+          ],
+          "quiz": {
+            "question": "Welke pompcurve past het beste bij een goed waterzijdig ingeregelde installatie?",
+            "answers": [
+              {
+                "text": "Constante druk",
+                "correct": true
+              },
+              {
+                "text": "Constant toerental",
+                "correct": false
+              },
+              {
+                "text": "Proportionele druk",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt, bij constante druk blijft het drukverschil gelijk ongeacht de volumestroom.",
+            "feedbackWrong": "Niet juist. Bij een goed ingeregelde installatie is constante druk de voorkeursinstelling."
+          },
+          "xp": 50
         },
         {
           "id": "bypass-buffervat",
           "number": 14,
           "name": "Bypass en Buffervat",
           "summary": "Bereken minimum volumestroom en leer AVDO toepassen.",
-          "learn": [ "Minimum volumestroom", "Buffervat berekenen", "AVDO gebruiken" ],
-          "features": [ "Calculator", "Praktijkopdrachten", "Diagnostiek" ]
+          "learn": [
+            "Minimum volumestroom",
+            "Buffervat berekenen",
+            "AVDO gebruiken"
+          ],
+          "features": [
+            "Calculator",
+            "Praktijkopdrachten",
+            "Diagnostiek"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Moderne cv-ketels en warmtepompen moduleren hun vermogen. Voor een stabiele werking moet een minimale volumestroom en waterinhoud gewaarborgd blijven die past bij het minimumvermogen van het toestel."
+            },
+            {
+              "type": "formula",
+              "title": "Minimum volumestroom",
+              "formula": "qv(min) = (0,86 × Pmin) / ΔT",
+              "vars": [
+                {
+                  "symbol": "qv(min)",
+                  "desc": "Minimum volumestroom",
+                  "unit": "l/h"
+                },
+                {
+                  "symbol": "Pmin",
+                  "desc": "Minimum vermogen cv-ketel",
+                  "unit": "W"
+                },
+                {
+                  "symbol": "ΔT",
+                  "desc": "Verschil tussen Taanvoer en Tretour",
+                  "unit": "K"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Rekenvoorbeeld minimum volumestroom",
+              "text": "Een cv-ketel van 24 kW nominaal kan moduleren tot 25% van het vermogen (6000 W), bij Taanvoer 80°C / Tretour 60°C (ΔT = 20K).",
+              "result": "qv(min) = (0,86 × 6000) / 20 = 258 l/h"
+            },
+            {
+              "type": "formula",
+              "title": "Benodigde waterinhoud buffervat",
+              "formula": "Vbuffer = qv(min) × (tmin / 60)",
+              "vars": [
+                {
+                  "symbol": "Vbuffer",
+                  "desc": "Benodigde waterinhoud als buffer",
+                  "unit": "l"
+                },
+                {
+                  "symbol": "qv(min)",
+                  "desc": "Minimum volumestroom",
+                  "unit": "l/h"
+                },
+                {
+                  "symbol": "tmin",
+                  "desc": "Minimum draaitijd cv-ketel/warmtepomp",
+                  "unit": "min"
+                }
+              ]
+            },
+            {
+              "type": "example",
+              "title": "Rekenvoorbeeld buffervat",
+              "text": "Met qv(min) = 258 l/h en een gewenste minimale draaitijd van 10 minuten (cv-ketel; voor een warmtepomp vaak 30 minuten):",
+              "result": "Vbuffer = 258 × (10 / 60) = 43 l"
+            },
+            {
+              "type": "text",
+              "text": "Wanneer in de woonkamer/keuken altijd 2 à 3 radiatoren openstaan, kan de minimum volumestroom daarmee gewaarborgd worden zonder extra voorziening. Is dat niet genoeg (bijvoorbeeld bij veel elektronische thermostaten), dan wordt een AVDO (automatische volumestroom-drukverschil-overstort) toegepast - uitsluitend bij individuele warmteopwekking, nooit bij stadsverwarming."
+            }
+          ],
+          "quiz": {
+            "question": "Een warmtepomp heeft meestal een langere minimale draaitijd nodig dan een cv-ketel. Wat betekent dit voor het buffervat?",
+            "answers": [
+              {
+                "text": "Het buffervat moet groter zijn, omdat Vbuffer evenredig is met de draaitijd tmin",
+                "correct": true
+              },
+              {
+                "text": "Het buffervat kan kleiner zijn",
+                "correct": false
+              },
+              {
+                "text": "De draaitijd heeft geen invloed op het buffervat",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Juist: bij 30 minuten in plaats van 10 minuten moet het buffervat drie keer zo groot zijn.",
+            "feedbackWrong": "Niet juist. Kijk naar de formule: Vbuffer is recht evenredig met tmin."
+          },
+          "xp": 50
         }
       ]
     },
@@ -157,16 +1235,131 @@
           "number": 15,
           "name": "Vullen en Ontluchten",
           "summary": "Los de melding 'borrelende radiatoren' systematisch op.",
-          "learn": [ "Ketel uitschakelen", "Systeem vullen", "Radiatoren ontluchten", "Druk controleren" ],
-          "features": [ "Praktijksimulator" ]
+          "learn": [
+            "Ketel uitschakelen",
+            "Systeem vullen",
+            "Radiatoren ontluchten",
+            "Druk controleren"
+          ],
+          "features": [
+            "Praktijksimulator"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Na montage van nieuwe radiatorafsluiters moet de installatie zorgvuldig gevuld en ontlucht worden. De ideale druk ligt tussen 1,5 en 2,0 bar."
+            },
+            {
+              "type": "list",
+              "title": "Stappen vullen",
+              "items": [
+                "1. Zorg dat de ketel niet inschakelt (thermostaat laag, bij analoge ketels stekker eruit) en laat 30 minuten afkoelen",
+                "2. Sluit de vulslang aan op de koudwaterkraan, laat deze eerst volledig vollopen in een emmer voordat je 'm aansluit op de vulkraan - zo voorkom je lucht in de installatie",
+                "3. Open eerst de koudwaterkraan, dan de vulkraan; sluit bij 2,0 bar eerst de vulkraan, dan de waterkraan",
+                "4. Koppel de vulslang los bij de vulkraan en pas daarna bij de koudwaterkraan"
+              ]
+            },
+            {
+              "type": "list",
+              "title": "Stappen ontluchten",
+              "items": [
+                "1. Draai alle radiator- of thermostaatkranen volledig open",
+                "2. Zet de kamerthermostaat hoog en laat de verwarming 15 minuten draaien op een zo hoog mogelijke aanvoertemperatuur",
+                "3. Haal de stekker van de cv-ketel eruit en wacht 10 minuten",
+                "4. Ontlucht van beneden naar boven, begin bij de laagst gelegen radiator; open ontluchtingsventielen voorzichtig met een doekje of bakje eronder",
+                "5. Ontlucht ook het expansievat met het bijbehorende sleuteltje",
+                "6. Steek de stekker terug en controleer de waterdruk"
+              ]
+            }
+          ],
+          "quiz": {
+            "question": "Waarom begin je bij het ontluchten bij de laagst gelegen radiator?",
+            "answers": [
+              {
+                "text": "Omdat lucht naar boven stijgt en je van beneden naar boven moet werken",
+                "correct": true
+              },
+              {
+                "text": "Omdat dat toevallig de snelste radiator is",
+                "correct": false
+              },
+              {
+                "text": "De volgorde maakt niets uit",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt, zo werk je systematisch de lucht uit het hele systeem.",
+            "feedbackWrong": "Niet juist. Lucht stijgt op, dus je werkt van laag naar hoog."
+          },
+          "xp": 50
         },
         {
           "id": "klantmelding",
           "number": 16,
           "name": "Klantmelding Simulator",
           "summary": "Diagnosticeer koude, suizende radiatoren en een pendelende ketel.",
-          "learn": [ "Lucht", "Voorinstelling", "Pompinstelling", "Druk en volume" ],
-          "features": [ "100+ servicecases", "Diagnose uitvoeren", "Antwoordrapport maken" ]
+          "learn": [
+            "Lucht",
+            "Voorinstelling",
+            "Pompinstelling",
+            "Druk en volume"
+          ],
+          "features": [
+            "100+ servicecases",
+            "Diagnose uitvoeren",
+            "Antwoordrapport maken"
+          ],
+          "content": [
+            {
+              "type": "text",
+              "text": "Een handige vergelijking om aan bewoners uit te leggen: stel een tuinslang voor met gaatjes erin, elk gaatje is een radiator. Zonder de waterstromen per gaatje af te stellen, ontstaat een slechte verdeling - sommige gaatjes spuiten ver, andere nauwelijks."
+            },
+            {
+              "type": "list",
+              "title": "Veelvoorkomende klachten door slecht inregelen",
+              "items": [
+                "Radiatoren die slecht of niet warm worden (vooral ver van de ketel of hoog in het gebouw)",
+                "Hinderlijk suizend geluid bij afsluiters of kranen",
+                "Ongelijkmatige opwarming tussen ruimtes",
+                "Hogere stookkosten door onnodig hoge volumestromen"
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Door de waterstromen per radiator af te stemmen op de gewenste watertemperaturen en de afmetingen/het type van de radiator, blijft de optimale waterstroom gewaarborgd - ook wanneer slechts enkele radiatoren openstaan."
+            },
+            {
+              "type": "list",
+              "title": "Resultaat van goed inregelen",
+              "items": [
+                "Gelijkmatige opwarming van radiatoren",
+                "Minder warmteverlies van leidingen",
+                "Beter rendement van warmtepomp of cv-ketel",
+                "Geen hinderlijk suizend geluid",
+                "Lagere stookkosten"
+              ]
+            }
+          ],
+          "quiz": {
+            "question": "Een bewoner meldt: 'de radiator op zolder wordt niet warm en de kraan suist'. Wat is de meest waarschijnlijke oorzaak?",
+            "answers": [
+              {
+                "text": "De installatie is niet (goed) waterzijdig ingeregeld",
+                "correct": true
+              },
+              {
+                "text": "De radiator is te groot gekozen",
+                "correct": false
+              },
+              {
+                "text": "Dit duidt altijd op een lekkage",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Juist - dit is het klassieke symptoom van een niet of slecht ingeregelde installatie.",
+            "feedbackWrong": "Denk aan de les: suizen + koude radiatoren wijst op een inregelprobleem."
+          },
+          "xp": 50
         }
       ]
     }
