@@ -29,6 +29,8 @@ public sealed class ContentBlock
     public string? BelowText { get; set; }
     public string? AboveText { get; set; }
     public List<ContentEntry> Options { get; set; } = [];
+    // "case-simulator": CaseId verwijst naar een rekenmodel + schuifjes die in app.js zijn gedefinieerd.
+    public string? CaseId { get; set; }
 }
 
 public sealed class FormulaVar { public string Symbol { get; set; } = ""; public string Desc { get; set; } = ""; public string Unit { get; set; } = ""; }

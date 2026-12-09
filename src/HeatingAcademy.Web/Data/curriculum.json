@@ -1940,6 +1940,228 @@
           }
         }
       ]
+    },
+    {
+      "number": 9,
+      "name": "Praktijkcases: ontdek de oplossing",
+      "modules": [
+        {
+          "id": "case-dichtgedraaide-radiatoren",
+          "number": 25,
+          "name": "Case 1: De dichtgedraaide radiatoren",
+          "summary": "“De radiator in de gang suist en wordt snoeiheet zodra de slaapkamers dicht staan.”",
+          "learn": [
+            "Wat er gebeurt met druk en debiet als andere radiatoren dichtgaan",
+            "Verschil in gedrag tussen een statische en een dynamische instelling"
+          ],
+          "features": [
+            "Ontdek-opdracht met 4 schuiven"
+          ],
+          "xp": 70,
+          "content": [
+            {
+              "type": "text",
+              "text": "Een bewoner belt: “De radiator in de gang suist en wordt snoeiheet zodra de slaapkamers dicht staan, maar overdag is het prima.” Schuif met het aantal openstaande radiatoren, de pompdruk en de voorinstelling tot de klacht verdwijnt. Kijk wat er gebeurt met het debiet, de retourtemperatuur en het geluid - en vergelijk statisch met dynamisch."
+            },
+            {
+              "type": "case-simulator",
+              "caseId": "case1"
+            }
+          ],
+          "quiz": {
+            "question": "Wat gebeurt er in een statisch ingeregeld systeem als meerdere radiatoren dichtgaan?",
+            "answers": [
+              {
+                "text": "De druk over de overgebleven open radiatoren stijgt, met meer debiet, geluid en een hogere retourtemperatuur tot gevolg",
+                "correct": true
+              },
+              {
+                "text": "Er verandert niets aan de open radiatoren",
+                "correct": false
+              },
+              {
+                "text": "De open radiatoren krijgen juist minder water",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Precies wat je in de simulatie zag gebeuren.",
+            "feedbackWrong": "Kijk nog eens naar wat er gebeurde toen je radiatoren 'dichtdraaide' in de simulatie."
+          }
+        },
+        {
+          "id": "case-stooklijn-isolatie",
+          "number": 26,
+          "name": "Case 2: De stooklijn en na-isolatie",
+          "summary": "“Sinds de nieuwe isolatie durven we de ketel lager te zetten, maar is dat altijd slim?”",
+          "learn": [
+            "Verband tussen buitentemperatuur, stooklijn en aanvoertemperatuur",
+            "Waarom een lagere aanvoertemperatuur een correctiefactor en voldoende radiatorvermogen vraagt"
+          ],
+          "features": [
+            "Ontdek-opdracht met 3 schuiven"
+          ],
+          "xp": 70,
+          "content": [
+            {
+              "type": "text",
+              "text": "Een VvE vraagt zich af: “Sinds de na-isolatie durven we de ketel lager te zetten, maar blijft het dan overal warm genoeg?” Schuif de buitentemperatuur, de stooklijn en het ΔT over de radiator en kijk wanneer de ruimte de warmtevraag nog kan bijbenen."
+            },
+            {
+              "type": "case-simulator",
+              "caseId": "case2"
+            }
+          ],
+          "quiz": {
+            "question": "Waarom kan een lagere aanvoertemperatuur toch een probleem geven, ondanks minder leidingverlies?",
+            "answers": [
+              {
+                "text": "Het radiatorvermogen bij die lagere temperatuur is kleiner (hogere correctiefactor), dus kan een tekort ontstaan",
+                "correct": true
+              },
+              {
+                "text": "Een lagere aanvoertemperatuur heeft geen enkel effect op het radiatorvermogen",
+                "correct": false
+              },
+              {
+                "text": "Een lagere aanvoertemperatuur verhoogt altijd het rendement zonder nadelen",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt - vandaar de correctiefactor die je eerder leerde.",
+            "feedbackWrong": "Denk aan de correctiefactor: bij een lager temperatuurtraject levert dezelfde radiator minder vermogen."
+          }
+        },
+        {
+          "id": "case-ketel-pendelen",
+          "number": 27,
+          "name": "Case 3: Ketel op deellast en pendelen",
+          "summary": "“De ketel klikt in de zomer steeds aan en uit - is dat normaal?”",
+          "learn": [
+            "Minimum volumestroom bij deellast",
+            "Hoe buffervolume en draaitijd samenhangen",
+            "Herkennen van pendelen"
+          ],
+          "features": [
+            "Ontdek-opdracht met 3 schuiven"
+          ],
+          "xp": 70,
+          "content": [
+            {
+              "type": "text",
+              "text": "Een bewoner meldt: “In de zomer, als alleen de badkamerradiator nog open staat, hoor ik de ketel om de paar minuten aan- en uitklikken.” Schuif het minimumvermogen, het ΔT en het beschikbare watervolume tot de ketel naar schatting lang genoeg blijft doordraaien."
+            },
+            {
+              "type": "case-simulator",
+              "caseId": "case3"
+            }
+          ],
+          "quiz": {
+            "question": "Wat is een directe oplossing tegen pendelen bij een laag minimumvermogen?",
+            "answers": [
+              {
+                "text": "Voldoende minimale volumestroom en waterinhoud garanderen, bijvoorbeeld met een buffervat",
+                "correct": true
+              },
+              {
+                "text": "De ketel harder laten stoken",
+                "correct": false
+              },
+              {
+                "text": "Alle radiatoren dichtdraaien",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt - dat is precies waar het buffervat voor dient.",
+            "feedbackWrong": "Denk aan de formules voor qv(min) en het buffervat die je eerder leerde."
+          }
+        },
+        {
+          "id": "case-pompcurve-ruis",
+          "number": 28,
+          "name": "Case 4: Pompcurve, ruis en de koude achterste radiator",
+          "summary": "“De radiator op zolder blijft koud, maar beneden bij de meterkast hoor je een constant suizen.”",
+          "learn": [
+            "Effect van pompcurve op drukverschil bij wisselende volumestroom",
+            "Afweging tussen voldoende druk ver weg en geluid dichtbij"
+          ],
+          "features": [
+            "Ontdek-opdracht met 3 schuiven"
+          ],
+          "xp": 70,
+          "content": [
+            {
+              "type": "text",
+              "text": "Een combinatie van klachten: “De radiator op zolder (ver van de ketel) blijft koud, maar beneden bij de meterkast hoor je continu geluid.” Schuif de pompstand, de pompcurve en de afstand tot de pomp tot beide klachten tegelijk zijn opgelost."
+            },
+            {
+              "type": "case-simulator",
+              "caseId": "case4"
+            }
+          ],
+          "quiz": {
+            "question": "Welke pompinstelling helpt meestal het beste om zowel geluid als een tekort bij verre radiatoren te voorkomen?",
+            "answers": [
+              {
+                "text": "Constante druk",
+                "correct": true
+              },
+              {
+                "text": "Altijd de hoogste pompstand met constant toerental",
+                "correct": false
+              },
+              {
+                "text": "Altijd de laagste pompstand",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt, zoals je ook bij pompinstellingen hebt geleerd.",
+            "feedbackWrong": "Denk terug aan de les over pompinstellingen: welke curve past het beste bij een goed ingeregelde installatie?"
+          }
+        },
+        {
+          "id": "case-radiatorvermogen-voorinstelling",
+          "number": 29,
+          "name": "Case 5: Radiatorvermogen en voorinstelling",
+          "summary": "“We hebben een nieuwe radiator geplaatst, maar hoe weet ik welke stand goed is?”",
+          "learn": [
+            "Verband tussen vermogen, ΔT en benodigde volumestroom",
+            "Hoe de voorinstelling het werkelijke debiet begrenst"
+          ],
+          "features": [
+            "Ontdek-opdracht met 3 schuiven"
+          ],
+          "xp": 70,
+          "content": [
+            {
+              "type": "text",
+              "text": "Een monteur vraagt zich af welke voorinstelling goed is bij een nieuwe radiator. Schuif het radiatorvermogen, het ΔT en de voorinstelling tot het doorgelaten debiet bij het benodigde debiet past - niet te laag (ruimte blijft achter) en niet te hoog (kortsluiting)."
+            },
+            {
+              "type": "case-simulator",
+              "caseId": "case5"
+            }
+          ],
+          "quiz": {
+            "question": "Wat bepaalt samen het benodigde debiet door een radiator?",
+            "answers": [
+              {
+                "text": "Het radiatorvermogen en het ΔT (qv = 0,86 × P / ΔT)",
+                "correct": true
+              },
+              {
+                "text": "Alleen de voorinstelling",
+                "correct": false
+              },
+              {
+                "text": "Alleen het drukverschil",
+                "correct": false
+              }
+            ],
+            "feedbackCorrect": "Klopt - en de voorinstelling plus het drukverschil bepalen vervolgens wat er werkelijk doorheen komt.",
+            "feedbackWrong": "Denk terug aan de volumestroomformule qv = 0,86 × P / ΔT."
+          }
+        }
+      ]
     }
   ],
   "gamification": {
