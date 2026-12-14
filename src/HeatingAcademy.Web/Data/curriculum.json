@@ -1292,8 +1292,27 @@
           }
         },
         {
-          "id": "vullen-ontluchten",
+          "id": "ketel-hydraulica-lab",
           "number": 16,
+          "name": "Combi-ketel hydraulica lab",
+          "summary": "Verander vermogen, temperaturen, drukverschil en klepinstelling en volg direct hoe qv, Kv en afgegeven vermogen samen veranderen.",
+          "learn": [
+            "Volumestroom qv en radiatorvermogen P",
+            "Temperatuurtraject aanvoer, retour en ΔT",
+            "Drukverschil Δp en klepdoorlaat Kv/Kvs",
+            "Een diagnose onderbouwen met live systeemmeters"
+          ],
+          "features": [
+            "Gekoppelde schuiven en systeemmeters",
+            "Per-element feedback met uitleg",
+            "Voorbeeldinstellingen voor één radiator"
+          ],
+          "xp": 75,
+          "content": []
+        },
+        {
+          "id": "vullen-ontluchten",
+          "number": 17,
           "name": "Vullen en Ontluchten",
           "summary": "Los de melding 'borrelende radiatoren' systematisch op.",
           "learn": [
@@ -1356,7 +1375,7 @@
         },
         {
           "id": "klantmelding",
-          "number": 17,
+          "number": 18,
           "name": "Klantmelding Simulator",
           "summary": "Diagnosticeer koude, suizende radiatoren en een pendelende ketel.",
           "learn": [
@@ -1430,7 +1449,7 @@
       "modules": [
         {
           "id": "appCaseSchuiven",
-          "number": 18,
+          "number": 19,
           "name": "Storingslab: tien cases",
           "summary": "Los praktijkklachten op door systeeminstellingen te onderzoeken, symptomen te vergelijken en je diagnose te onderbouwen.",
           "learn": [
@@ -1457,7 +1476,7 @@
       "modules": [
         {
           "id": "regelgeving-inregelen",
-          "number": 19,
+          "number": 20,
           "name": "Regelgeving waterzijdig inregelen",
           "summary": "Wanneer ben je wettelijk verplicht om waterzijdig in te regelen?",
           "learn": [
@@ -1533,7 +1552,7 @@
         },
         {
           "id": "energetisch-voordeel",
-          "number": 20,
+          "number": 21,
           "name": "Energetisch voordeel per inregelmethode",
           "summary": "Vergelijk de energie- en gasbesparing van de vier inregelmethoden volgens NTA 8800.",
           "learn": [
@@ -1600,7 +1619,7 @@
         },
         {
           "id": "methode-asv",
-          "number": 21,
+          "number": 22,
           "name": "Dynamische methode ASV",
           "summary": "Een drukverschilregelaar per strang of woning houdt de druk automatisch constant.",
           "learn": [
@@ -1666,7 +1685,7 @@
         },
         {
           "id": "methode-dv",
-          "number": 22,
+          "number": 23,
           "name": "Dynamische methode DV",
           "summary": "Eén radiatorafsluiter met geïntegreerde drukverschilregeling - geen extra componenten nodig.",
           "learn": [
@@ -1745,7 +1764,7 @@
         },
         {
           "id": "thermostatische-bediening",
-          "number": 23,
+          "number": 24,
           "name": "Selectie van thermostatische bediening",
           "summary": "Kies het juiste regelelement, zodat de ruimtetemperatuur correct wordt gemeten.",
           "learn": [
@@ -1807,7 +1826,7 @@
         },
         {
           "id": "radiatorafsluiters-overzicht",
-          "number": 24,
+          "number": 25,
           "name": "Radiatorafsluiters en inregelvoorzieningen",
           "summary": "De uitvoeringen van RA-N/RA-DV afsluiters en de voorzieningen per strang of woning.",
           "learn": [
@@ -1899,7 +1918,7 @@
         },
         {
           "id": "pompinstellingen-optimaliseren",
-          "number": 25,
+          "number": 26,
           "name": "Pompinstellingen en warmteopwekking optimaliseren",
           "summary": "De stooklijn en de juiste pompcurve dragen bij aan een energiezuinige installatie.",
           "learn": [
