@@ -96,7 +96,6 @@
 @media(max-width:560px){.hydraulic-intro{display:grid}.hydraulic-model-tag{justify-self:start}.hydraulic-controls{grid-template-columns:1fr}.hydraulic-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.hydraulic-notice{grid-template-columns:10px minmax(0,1fr)}.notice-state{grid-column:2;justify-self:start}.hydraulic-pipe-visual{grid-template-columns:auto 1fr auto;gap:5px;padding:10px}.pipe-core{gap:4px;font-size:.64rem}.pipe-radiator{gap:2px;padding:4px}.pipe-radiator i{width:3px;height:18px}}
 
 /* Volledig ketelsysteem als interactieve hoofdweergave */
-.hydraulic-lab{gap:20px;padding:clamp(14px,2.4vw,25px)}
 .hydraulic-intro h3{margin:5px 0 8px;font-size:1.28rem}
 .hydraulic-intro p{max-width:780px;font-size:.9rem}
 .hydraulic-model-tag{padding:10px 12px;border-radius:10px;text-align:center}
@@ -141,7 +140,6 @@
 @media(max-width:480px){.hydraulic-controls{grid-template-columns:1fr}.hydraulic-section-heading{align-items:flex-start;flex-direction:column}.hydraulic-symbols{grid-template-columns:1fr}.hydraulic-symbols>div{grid-template-columns:90px 1fr}.hydraulic-notice{padding:9px}.hydraulic-live{gap:9px}.hydraulic-lab{padding:12px}}
 
 /* Compacte systeemwerkbank, live formules en vier diagnoses */
-.hydraulic-lab{gap:13px;padding:clamp(11px,1.8vw,19px)}
 .hydraulic-intro{gap:10px;align-items:center}.hydraulic-intro h3{font-size:1.12rem}.hydraulic-intro p{font-size:.77rem;line-height:1.42}.hydraulic-model-tag{padding:7px 10px;font-size:.65rem}
 .hydraulic-workspace{display:grid;grid-template-columns:minmax(225px,.38fr) minmax(0,1fr);gap:10px;align-items:stretch}
 .hydraulic-controls-panel{min-width:0;padding:12px;border-radius:13px}
@@ -178,7 +176,7 @@
 .hydraulic-reference{gap:8px;padding:12px}.hydraulic-reference-title h3{font-size:.95rem}.hydraulic-reference-grid{gap:6px}
 .formula-card{padding:7px 8px;gap:3px}.formula-card strong{font-size:.57rem}.formula-card b{color:#19385f;font-size:.66rem;line-height:1.35}.formula-card b span,.formula-card output{color:#1767bd;font-weight:900;font-variant-numeric:tabular-nums}.formula-card output{display:inline}.formula-card small{font-size:.56rem}
 .hydraulic-symbol-panel{border:1px solid #e3eaf2;border-radius:9px;background:#fff}.hydraulic-symbol-panel summary{padding:7px 9px;color:#294a76;font-size:.68rem;font-weight:800;cursor:pointer}.hydraulic-symbols{grid-template-columns:repeat(3,minmax(0,1fr));padding:0 9px 5px}.hydraulic-symbols>div{grid-template-columns:minmax(48px,.48fr) 1fr;gap:5px;padding:5px 2px}.hydraulic-symbols dt{font-size:.62rem}.hydraulic-symbols dd{font-size:.59rem}.hydraulic-reference .model-note{font-size:.6rem}
-.lesson-sidebar #sidebarFormulas,.lesson-sidebar #sidebarSymbols,.lesson-sidebar .sidebar-nav{display:none}
+#lesson.has-inline-reference .lesson-sidebar #sidebarFormulas,#lesson.has-inline-reference .lesson-sidebar #sidebarSymbols,#lesson.has-inline-reference .lesson-sidebar .sidebar-nav{display:none}
 .hydraulic-system [data-system-component].is-highlighted{filter:drop-shadow(0 0 8px #f4a32b);opacity:1!important}.hydraulic-system .is-highlighted .boiler-shell,.hydraulic-system .is-highlighted .pump-body,.hydraulic-system .is-highlighted .radiator-body{stroke:#e89b27;stroke-width:5}.hydraulic-system .is-highlighted .condens,.hydraulic-system .is-highlighted .trap{stroke:#e08b22;stroke-width:8}
 @media(max-width:820px){.hydraulic-workspace{grid-template-columns:minmax(210px,.36fr) minmax(0,1fr)}.hydraulic-live{grid-template-columns:1fr}.hydraulic-live-heading p{max-width:none}}
 @media(max-width:620px){.hydraulic-workspace{grid-template-columns:1fr}.hydraulic-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.hydraulic-system svg{min-width:560px;max-height:none}.hydraulic-svg-wrap{display:block;overflow-x:auto}.hydraulic-feedback{grid-template-columns:1fr}.hydraulic-symbols{grid-template-columns:repeat(2,minmax(0,1fr))}.hydraulic-intro{align-items:flex-start}.hydraulic-model-tag{align-self:flex-start}}

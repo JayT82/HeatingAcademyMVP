@@ -104,8 +104,8 @@
                 ],
                 [
                   "Kv-waarde",
-                  "Volumestroom door (radiator)afsluiter bij een inregelstand en 1 bar drukverschil",
-                  "(m³/h)/bar"
+                  "Volumestroomcoëfficiënt van de (radiator)afsluiter bij 1 bar drukverschil",
+                  "m³/h (bij Δp = 1 bar)"
                 ],
                 [
                   "Kvs-waarde",
