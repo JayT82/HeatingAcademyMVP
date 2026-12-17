@@ -776,7 +776,7 @@
                 [
                   "RA-DV",
                   "Dynamisch per radiator",
-                  "★★★★★☆",
+                  "★★★★★★",
                   "15 kWh/m²",
                   "1,71 m³/m²"
                 ]
@@ -810,7 +810,7 @@
               }
             ],
             "feedbackCorrect": "Juist, RA-DV geeft de hoogste energie- en gasbesparing.",
-            "feedbackWrong": "Niet juist. Kijk naar de tabel: RA-DV heeft 5 sterren en de hoogste besparing."
+            "feedbackWrong": "Niet juist. Kijk naar de tabel: RA-DV heeft 6 sterren en de hoogste besparing."
           },
           "xp": 50
         },
