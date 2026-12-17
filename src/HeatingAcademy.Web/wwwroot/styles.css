@@ -139,3 +139,47 @@
 @media(max-width:950px){.hydraulic-live{grid-template-columns:1fr}.hydraulic-live-heading p{max-width:640px}}
 @media(max-width:700px){.hydraulic-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hydraulic-reference-grid{grid-template-columns:1fr}.hydraulic-symbols{grid-template-columns:repeat(2,minmax(0,1fr))}.hydraulic-system figcaption{align-items:flex-start;flex-direction:column}.system-legend{flex-wrap:wrap}}
 @media(max-width:480px){.hydraulic-controls{grid-template-columns:1fr}.hydraulic-section-heading{align-items:flex-start;flex-direction:column}.hydraulic-symbols{grid-template-columns:1fr}.hydraulic-symbols>div{grid-template-columns:90px 1fr}.hydraulic-notice{padding:9px}.hydraulic-live{gap:9px}.hydraulic-lab{padding:12px}}
+
+/* Compacte systeemwerkbank, live formules en vier diagnoses */
+.hydraulic-lab{gap:13px;padding:clamp(11px,1.8vw,19px)}
+.hydraulic-intro{gap:10px;align-items:center}.hydraulic-intro h3{font-size:1.12rem}.hydraulic-intro p{font-size:.77rem;line-height:1.42}.hydraulic-model-tag{padding:7px 10px;font-size:.65rem}
+.hydraulic-workspace{display:grid;grid-template-columns:minmax(225px,.38fr) minmax(0,1fr);gap:10px;align-items:stretch}
+.hydraulic-controls-panel{min-width:0;padding:12px;border-radius:13px}
+.hydraulic-section-heading{margin-bottom:8px}.hydraulic-section-heading h3{font-size:.96rem}
+.hydraulic-controls{grid-template-columns:1fr;gap:8px;padding:0}
+.hydraulic-control{gap:3px 7px;font-size:.68rem}.hydraulic-control output{font-size:.69rem}.hydraulic-control input[type=range]{margin:0 0 2px}
+.hydraulic-scenario-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:8px;padding-top:8px;border-top:1px solid #e8edf4}
+.hydraulic-scenario-tools>strong{grid-column:1/-1;color:#596981;font-size:.66rem}
+.hydraulic-scenario-tools button{min-width:0;padding:6px 7px;border:1px solid #dce4ef;border-radius:8px;background:#f8faff;color:#344461;text-align:left;font-size:.61rem;font-weight:750;line-height:1.25;cursor:pointer}
+.hydraulic-scenario-tools button:hover,.hydraulic-scenario-tools button:focus-visible{border-color:#6e97db;background:#eef4ff;outline:2px solid #d5e4ff;outline-offset:1px}
+.hydraulic-scenario-tools #hyd-reset{border-color:#bfd0e6;background:#fff;color:#214879}
+.hydraulic-system{align-self:stretch;display:flex;flex-direction:column}
+.hydraulic-system figcaption{padding:8px 10px}.hydraulic-system figcaption strong{font-size:.75rem}.hydraulic-system figcaption small{font-size:.61rem}
+.system-legend{font-size:.58rem}
+.hydraulic-svg-wrap{flex:1;display:grid;align-items:center;overflow:hidden}
+.hydraulic-system svg{min-width:0;width:100%;height:auto;max-height:410px}
+.svg-label{fill:#263b59;font-size:19px;font-weight:800}.svg-small-label{fill:#2f425d;font-size:15px;font-weight:800}.svg-micro-label{fill:#53647c;font-size:12px;font-weight:700}.tag-caption{fill:#465a76;font-size:13px;font-weight:800}.tag-value{fill:#a83e31;font-size:22px;font-weight:900}.small-value{font-size:17px}.boiler-brand{fill:#263c59;font-size:15px}.boiler-display-text{font-size:8px}.boiler-small{fill:#52637a;font-size:9px}.pipe-word{font-size:13px}
+.flow-dashes{stroke-width:4;stroke-dasharray:3 17;animation-duration:var(--flow-duration,1.4s)}.flow-low .flow-dashes{animation-duration:var(--flow-duration,3s)}.flow-high .flow-dashes{animation-duration:var(--flow-duration,.6s)}
+.return-cool .return-main{stroke:#3173c8}.return-transition .return-main{stroke:#e3a13e}.return-hot .return-main{stroke:#dc4e3f}.return-hot .condens,.return-hot .trap{stroke:#d75243;stroke-dasharray:7 4}.return-hot .svg-micro-label#hyd-svg-condense{fill:#b23e31;font-weight:900}
+.hydraulic-live{grid-template-columns:minmax(145px,.35fr) minmax(0,1fr);gap:10px;padding-top:9px}
+.hydraulic-live-heading h3{font-size:.95rem}.hydraulic-live-heading p{font-size:.67rem}
+.hydraulic-feedback{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.hydraulic-diagnostic{min-width:0;align-self:start;overflow:hidden;border:1px solid #dbe4ef;border-radius:10px;background:#fff;transition:border-color .15s,box-shadow .15s,transform .15s}
+.hydraulic-diagnostic summary{display:grid;grid-template-columns:9px minmax(0,1fr) auto;align-items:center;gap:7px;min-height:37px;padding:7px 9px;list-style:none;cursor:pointer}
+.hydraulic-diagnostic summary::-webkit-details-marker{display:none}.hydraulic-diagnostic summary::marker{content:""}
+.diagnostic-dot{width:8px;height:8px;border-radius:50%;background:#20a066}.hydraulic-diagnostic summary strong{min-width:0;color:#253a59;font-size:.69rem;line-height:1.2}.hydraulic-diagnostic .notice-state{grid-column:auto;justify-self:end;margin:0;padding:3px 6px;font-size:.56rem;font-weight:800}
+.hydraulic-diagnostic[data-status=good]{border-color:#cfe8da;background:#f9fdfa}.hydraulic-diagnostic[data-status=good] .diagnostic-dot{background:#23955f}.hydraulic-diagnostic[data-status=warning]{border-color:#eddbb6;background:#fffdf8}.hydraulic-diagnostic[data-status=warning] .diagnostic-dot{background:#d7941e}.hydraulic-diagnostic[data-status=bad]{border-color:#efcfca;background:#fff9f8}.hydraulic-diagnostic[data-status=bad] .diagnostic-dot{background:#d34f42}
+.hydraulic-diagnostic[data-status=good] .notice-state{background:#e8f5ed;color:#26794f}.hydraulic-diagnostic[data-status=warning] .notice-state{background:#fff1d2;color:#8e5c08}.hydraulic-diagnostic[data-status=bad] .notice-state{background:#fde9e6;color:#a43d34}
+.hydraulic-diagnostic:not([open]) summary{min-height:34px}.hydraulic-diagnostic:not([open]) .diagnostic-detail{display:none}
+.diagnostic-detail{display:grid;gap:0;padding:0 10px 7px 24px;border-top:1px solid #e9edf3}
+.diagnostic-detail p{display:grid;grid-template-columns:max-content 1fr;gap:5px;margin:0;padding:5px 0;border-bottom:1px solid #edf1f5;color:#59677c;font-size:.63rem;line-height:1.3}
+.diagnostic-detail p:last-child{border:0}.diagnostic-detail b{color:#334967;white-space:nowrap;font-size:.61rem}
+.hydraulic-diagnostic:hover,.hydraulic-diagnostic:focus-within{border-color:#82a4d5;box-shadow:0 0 0 2px #e0ebfa}
+.hydraulic-reference{gap:8px;padding:12px}.hydraulic-reference-title h3{font-size:.95rem}.hydraulic-reference-grid{gap:6px}
+.formula-card{padding:7px 8px;gap:3px}.formula-card strong{font-size:.57rem}.formula-card b{color:#19385f;font-size:.66rem;line-height:1.35}.formula-card b span,.formula-card output{color:#1767bd;font-weight:900;font-variant-numeric:tabular-nums}.formula-card output{display:inline}.formula-card small{font-size:.56rem}
+.hydraulic-symbol-panel{border:1px solid #e3eaf2;border-radius:9px;background:#fff}.hydraulic-symbol-panel summary{padding:7px 9px;color:#294a76;font-size:.68rem;font-weight:800;cursor:pointer}.hydraulic-symbols{grid-template-columns:repeat(3,minmax(0,1fr));padding:0 9px 5px}.hydraulic-symbols>div{grid-template-columns:minmax(48px,.48fr) 1fr;gap:5px;padding:5px 2px}.hydraulic-symbols dt{font-size:.62rem}.hydraulic-symbols dd{font-size:.59rem}.hydraulic-reference .model-note{font-size:.6rem}
+.lesson-sidebar #sidebarFormulas,.lesson-sidebar #sidebarSymbols,.lesson-sidebar .sidebar-nav{display:none}
+.hydraulic-system [data-system-component].is-highlighted{filter:drop-shadow(0 0 8px #f4a32b);opacity:1!important}.hydraulic-system .is-highlighted .boiler-shell,.hydraulic-system .is-highlighted .pump-body,.hydraulic-system .is-highlighted .radiator-body{stroke:#e89b27;stroke-width:5}.hydraulic-system .is-highlighted .condens,.hydraulic-system .is-highlighted .trap{stroke:#e08b22;stroke-width:8}
+@media(max-width:820px){.hydraulic-workspace{grid-template-columns:minmax(210px,.36fr) minmax(0,1fr)}.hydraulic-live{grid-template-columns:1fr}.hydraulic-live-heading p{max-width:none}}
+@media(max-width:620px){.hydraulic-workspace{grid-template-columns:1fr}.hydraulic-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.hydraulic-system svg{min-width:560px;max-height:none}.hydraulic-svg-wrap{display:block;overflow-x:auto}.hydraulic-feedback{grid-template-columns:1fr}.hydraulic-symbols{grid-template-columns:repeat(2,minmax(0,1fr))}.hydraulic-intro{align-items:flex-start}.hydraulic-model-tag{align-self:flex-start}}
+@media(max-width:430px){.hydraulic-controls{grid-template-columns:1fr}.hydraulic-symbols{grid-template-columns:1fr}.hydraulic-diagnostic summary strong{font-size:.72rem}.diagnostic-detail p{grid-template-columns:1fr;gap:2px}}
