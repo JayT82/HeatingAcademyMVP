@@ -1228,7 +1228,7 @@
           "id": "inregelproces",
           "number": 15,
           "name": "Het inregelproces uitgelegd",
-          "summary": "De vier stappen die voorafgaan aan en onderdeel zijn van het waterzijdig inregelen.",
+          "summary": "Doorloop vermogen, debiet, voorinstelling en drukverschil en volg de berekende gevolgen live in het cv-systeem.",
           "learn": [
             "Radiatorvermogen bepalen",
             "Benodigde volumestroom",
@@ -1236,7 +1236,9 @@
             "Inregelrapport opstellen"
           ],
           "features": [
-            "Stappenplan met toelichting"
+            "Interactieve route langs vier inregelstappen",
+            "Vermogensschatting en live qv/Kv-formules",
+            "Volledig systeemschema met gekoppelde waarden"
           ],
           "xp": 50,
           "content": [
@@ -1314,7 +1316,7 @@
           "id": "vullen-ontluchten",
           "number": 17,
           "name": "Vullen en Ontluchten",
-          "summary": "Los de melding 'borrelende radiatoren' systematisch op.",
+          "summary": "Doorloop veilig vullen en ontluchten stap voor stap en volg tegelijk de waarden in de ketelinstallatie.",
           "learn": [
             "Ketel uitschakelen",
             "Systeem vullen",
@@ -1322,7 +1324,9 @@
             "Druk controleren"
           ],
           "features": [
-            "Praktijksimulator"
+            "Volgordecheck voor vullen en ontluchten",
+            "Drukschuif met fabrikantafhankelijke uitleg",
+            "Live systeemweergave en kennischeck"
           ],
           "content": [
             {
@@ -1377,7 +1381,7 @@
           "id": "klantmelding",
           "number": 18,
           "name": "Klantmelding Simulator",
-          "summary": "Diagnosticeer koude, suizende radiatoren en een pendelende ketel.",
+          "summary": "Onderzoek serviceklachten met een eerste hypothese, systeemschuiven en gekoppelde diagnoses.",
           "learn": [
             "Lucht",
             "Voorinstelling",
@@ -1385,9 +1389,9 @@
             "Druk en volume"
           ],
           "features": [
-            "100+ servicecases",
-            "Diagnose uitvoeren",
-            "Antwoordrapport maken"
+            "Drie herkenbare klachtenscenario’s",
+            "Hypothese kiezen en instellingen onderzoeken",
+            "Vier live diagnoses op het volledige systeem"
           ],
           "content": [
             {
